@@ -1,0 +1,58 @@
+{
+  "pc": {
+    "versionCode": 10101999,
+    "versionName": "1.1.1",
+    "news": {
+      "en": [
+        "Quest: new versions now install right from this launcher, without the PC.",
+        "Eight looks to choose from, four women and four men. Others see them online.",
+        "The game's own music on the car display, by genre and song.",
+        "Quest: driving and the garage can be played on a flat screen.",
+        "Fixed the pale strip at the edge of the windscreen."
+      ],
+      "cs": [
+        "Quest: nové verze se teď instalují přímo z tohoto launcheru, bez počítače.",
+        "Osm vzhledů postav, čtyři ženy a čtyři muži. Vidí je i ostatní online.",
+        "Hudba ze hry na displeji v autě, podle žánru i skladby.",
+        "Quest: jízda i garáž jdou hrát na plochém plátně.",
+        "Opravený světlý pruh na kraji čelního skla."
+      ]
+    },
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Remix-VR.zip",
+    "size": 1093211789,
+    "sha256": "ee5d3d6459834e0bb93fbfc97963281dcdab22b29ea4abf19930f45d02b41db0",
+    "patches": [
+      {
+        "from": 10100999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Remix-VR-update-1.1.1.zip",
+        "size": 193896232,
+        "sha256": "71ef695d6aaf4d1dca7c741562ba7ff3f1fadee0f919c8df48eb8e097ee641da"
+      }
+    ]
+  },
+  "quest": {
+    "versionCode": 10101999,
+    "versionName": "1.1.1",
+    "news": {
+      "en": [
+        "Quest: new versions now install right from this launcher, without the PC.",
+        "Eight looks to choose from, four women and four men. Others see them online.",
+        "The game's own music on the car display, by genre and song.",
+        "Quest: driving and the garage can be played on a flat screen.",
+        "Fixed the pale strip at the edge of the windscreen."
+      ],
+      "cs": [
+        "Quest: nové verze se teď instalují přímo z tohoto launcheru, bez počítače.",
+        "Osm vzhledů postav, čtyři ženy a čtyři muži. Vidí je i ostatní online.",
+        "Hudba ze hry na displeji v autě, podle žánru i skladby.",
+        "Quest: jízda i garáž jdou hrát na plochém plátně.",
+        "Opravený světlý pruh na kraji čelního skla."
+      ]
+    },
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Quest.apk",
+    "size": 184909604,
+    "sha256": "34b8db9ee3afa1c1faefc2876b091ba56eb2ad541f557da337dd75a0cfd9aff8",
+    "patches": [],
+    "game": "110c8bc5b2f577b1"
+  }
+}
