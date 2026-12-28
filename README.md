@@ -1,0 +1,92 @@
+# Midnight Club 3 Remix VR
+
+**A free, unofficial fan modification.** Play *Midnight Club 3: DUB Edition Remix* in VR on a PC headset, on a Meta Quest 3 by itself, or on a normal monitor.
+
+> **The game is not included.** You need your own disc image (ISO) of the original Xbox version. This project is not affiliated with, or approved by, Rockstar Games, Take-Two Interactive, DUB, Microsoft, Meta or any car manufacturer. All trademarks belong to their owners.
+
+**Download:** [Releases](../../releases) · [Česky](#česky)
+
+## What it does
+- You sit in the car: own cabins, working mirrors, hands on the wheel, gear lever and handbrake
+- You walk through garages, showrooms and the city, and buy and fit parts by hand
+- A telephone, a touch display and a map in the car
+- Your own character, night meets, police chases and money races
+- Menus in 14 languages
+
+## What you need
+- Windows 10 or 11 (64 bit) with about 20 GB of free space. The Quest version needs the PC once too, to prepare the game.
+- Your own ISO of *Midnight Club 3: DUB Edition Remix* for the original Xbox. The European disc is tested, the American one is not yet.
+- For VR: a PC headset, or a Meta Quest 3 with about 11 GB of free space and a USB cable
+
+Please do not ask for the game or post links to it here.
+
+## Install on a PC
+1. Download `MC3-Remix-VR.zip` from [Releases](../../releases) and unpack all of it.
+2. Drag your ISO onto **PC - drag ISO here.bat**. Wait for **DONE**, it takes a few minutes.
+3. The launcher opens. Click **Choose game** and pick the same ISO.
+4. Choose **VR** or **PC** (monitor) and press **Play**. For VR, start your headset first.
+
+Next time start `MC3\mc3_launcher.exe`. In the game, **F1** opens the settings.
+
+## Install on a Meta Quest 3
+1. Turn on **developer mode** for your headset in the Meta Horizon app on your phone.
+2. Download and unpack `MC3-Remix-VR.zip` on a Windows PC.
+3. Connect the headset to the PC with a USB cable.
+4. Drag your ISO onto **QUEST - drag ISO here.bat**.
+5. Put the headset on and allow **USB debugging**. Wait for **DONE** on the PC.
+6. In the headset open **Unknown sources**, start **MC3 Remix VR**, choose the ISO in the folder **Download** and press **Play**.
+
+After that the Quest needs no PC. You can delete the ISO from the headset's Download folder.
+
+## Play online
+1. In the launcher choose **RESURRECTION** and press **Play**.
+2. Choose **Online Career** in the main menu. No invitation or account is needed.
+
+The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your online career is stored on it.
+
+## Update
+Do the same steps with the new package. Do not uninstall the app from the Quest: that would delete your saves.
+
+## Good to know
+- The files are not signed, so Windows may warn about an unknown publisher. Compare the SHA-256 on the release page with your file.
+- Download only from this page.
+- Your PC makes the game's program from your own disc. **Never share** your ISO, `mcdub3remix.exe`, `libmain.so` or the folders `work` and `quest-out`: they contain the game.
+
+## Report a problem
+Open an [issue](../../issues): PC or Quest, your headset, what you did and what happened. Do not attach game files.
+
+## Terms and credits
+Free, for personal use. Do not re-upload, sell or present it as your own: see [LICENSE.md](LICENSE.md).
+
+Based on [mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) by Laure Ladastra (MIT) and [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) by sp00nz and contributors (MIT, with parts of [xemu](https://github.com/xemu-project/xemu) under LGPL). This is not an official version of those projects, so please report problems here and not there.
+
+---
+
+## Česky
+
+**Neoficiální fanouškovská modifikace zdarma.** Midnight Club 3: DUB Edition Remix ve VR na PC, samostatně na Meta Quest 3 nebo na obyčejném monitoru.
+
+> **Hra není součástí.** Potřebuješ vlastní obraz disku (ISO) verze pro původní Xbox. Projekt nemá nic společného s Rockstar Games, Take-Two Interactive, DUB, Microsoftem, Metou ani výrobci aut. Ochranné známky patří jejich vlastníkům.
+
+### Instalace na PC
+1. V [Releases](../../releases) stáhni `MC3-Remix-VR.zip` a celý ho rozbal. Potřebuješ Windows 10 nebo 11 a asi 20 GB místa.
+2. Přetáhni svoje ISO na **PC - drag ISO here.bat** a počkej na **DONE**. Trvá to pár minut.
+3. Otevře se launcher. Klikni na **Choose game** a vyber stejné ISO.
+4. Zvol **VR** nebo **PC** (monitor) a dej **Play**. Pro VR nejdřív zapni headset.
+
+### Instalace na Meta Quest 3
+1. V aplikaci Meta Horizon v telefonu zapni headsetu **režim pro vývojáře**.
+2. Na počítači s Windows stáhni a rozbal `MC3-Remix-VR.zip`.
+3. Připoj headset k počítači USB kabelem.
+4. Přetáhni svoje ISO na **QUEST - drag ISO here.bat**.
+5. Nasaď si headset, povol **ladění USB** a počkej na **DONE** na počítači.
+6. V headsetu otevři **Neznámé zdroje**, spusť **MC3 Remix VR**, vyber ISO ve složce **Download** a dej **Play**.
+
+### Hraní online
+V launcheru zvol **RESURRECTION**, dej **Play** a v hlavním menu vyber **Online Career**. Pozvánku ani účet nepotřebuješ. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvoji online kariéru.
+
+**Aktualizace:** stejný postup s novým balíčkem. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
+
+**Nikdy nesdílej** svoje ISO, `mcdub3remix.exe`, `libmain.so` ani složky `work` a `quest-out`. Obsahují hru.
+
+Mod je jen pro osobní použití. Nenahrávej ho jinam, neprodávej ho a nevydávej ho za svůj: [LICENSE.md](LICENSE.md).
