@@ -45,12 +45,18 @@ After that the Quest needs no PC. You can delete the ISO from the headset's Down
 The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your online career is stored on it.
 
 ## Update
-Do the same steps with the new package. Do not uninstall the app from the Quest: that would delete your saves.
+- **PC, from version 1.1.1 on:** the launcher finds a new version by itself, downloads it and makes the game anew.
+- **Quest, from version 1.1.1 on:** the launcher in the headset finds a new version by itself. Choose it, allow the installation and play on. No PC, no cable.
+- **From 1.1.0, once and for the last time by hand, PC and Quest:** copy the small update package from the release page over your folder, then drag your ISO onto the same `.bat` file again.
+
+Now and then a big change may need the Quest's game made on the PC again. The launcher then says so before it downloads anything.
+
+Your saves stay. Do not uninstall the app from the Quest: that would delete your saves.
 
 ## Good to know
 - The files are not signed, so Windows may warn about an unknown publisher. Compare the SHA-256 on the release page with your file.
 - Download only from this page.
-- Your PC makes the game's program from your own disc. **Never share** your ISO, `mcdub3remix.exe`, `libmain.so` or the folders `work` and `quest-out`: they contain the game.
+- Your PC makes the game's program from your own disc. **Never share** your ISO, `mcdub3remix.exe`, `libgame.so` or the folders `work` and `quest-out`: they contain the game.
 
 ## Report a problem
 Open an [issue](../../issues): PC or Quest, your headset, what you did and what happened. Do not attach game files.
@@ -88,9 +94,9 @@ Based on [mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) by Laure Ladast
 ### Hraní online
 V launcheru zvol **RESURRECTION**, dej **Play** a v hlavním menu vyber **Online Career**. Pozvánku ani účet nepotřebuješ. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvoji online kariéru.
 
-**Aktualizace:** stejný postup s novým balíčkem. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
+**Aktualizace:** od verze 1.1.1 ji launcher na PC i v Questu najde a stáhne sám, Quest k tomu počítač nepotřebuje. Z verze 1.1.0 je potřeba ještě jednou stejný postup s novým balíčkem. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
 
-**Nikdy nesdílej** svoje ISO, `mcdub3remix.exe`, `libmain.so` ani složky `work` a `quest-out`. Obsahují hru.
+**Nikdy nesdílej** svoje ISO, `mcdub3remix.exe`, `libgame.so` ani složky `work` a `quest-out`. Obsahují hru.
 
 Mod je jen pro osobní použití. Nenahrávej ho jinam, neprodávej ho a nevydávej ho za svůj: [LICENSE.md](LICENSE.md).
 
