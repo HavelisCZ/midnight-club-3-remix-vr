@@ -1,58 +1,65 @@
 {
   "pc": {
-    "versionCode": 10101999,
-    "versionName": "1.1.1",
+    "versionCode": 10200999,
+    "versionName": "1.2.0",
     "news": {
       "en": [
-        "Quest: new versions now install right from this launcher, without the PC.",
-        "Eight looks to choose from, four women and four men. Others see them online.",
-        "The game's own music on the car display, by genre and song.",
-        "Quest: driving and the garage can be played on a flat screen.",
-        "Fixed the pale strip at the edge of the windscreen."
+        "Resurrection Online: one account with a name and password, one career on PC, PC VR and Quest.",
+        "Shared traffic, races apart from the lobby, leaderboards.",
+        "Calls, messages and voice between players. All of it can be switched off.",
+        "Cars at the night meets are tuned differently every time.",
+        "Quest: finer interiors, and faults at the windscreen and doors repaired."
       ],
       "cs": [
-        "Quest: nové verze se teď instalují přímo z tohoto launcheru, bez počítače.",
-        "Osm vzhledů postav, čtyři ženy a čtyři muži. Vidí je i ostatní online.",
-        "Hudba ze hry na displeji v autě, podle žánru i skladby.",
-        "Quest: jízda i garáž jdou hrát na plochém plátně.",
-        "Opravený světlý pruh na kraji čelního skla."
+        "Resurrection Online: jeden účet se jménem a heslem, jedna kariéra na PC, v PCVR i v Questu.",
+        "Společná doprava, závody mimo lobby a žebříčky.",
+        "Hovory, SMS a hlas mezi hráči. Všechno jde vypnout.",
+        "Auta na nočních srazech mají pokaždé jiný tuning.",
+        "Quest: podrobnější interiéry a opravené chyby u čelního skla a dveří."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Remix-VR.zip",
-    "size": 1093211789,
-    "sha256": "ee5d3d6459834e0bb93fbfc97963281dcdab22b29ea4abf19930f45d02b41db0",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-Remix-VR.zip",
+    "size": 1114031480,
+    "sha256": "eae8b1be013fee9cd24d99c7f0c025e89bb8b11c05aec10fdbb9e9b20f6229fe",
     "patches": [
       {
-        "from": 10100999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Remix-VR-update-1.1.1.zip",
-        "size": 193896232,
-        "sha256": "71ef695d6aaf4d1dca7c741562ba7ff3f1fadee0f919c8df48eb8e097ee641da"
+        "from": 10101999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-pc-1.1.1-to-1.2.0.zip",
+        "size": 209717490,
+        "sha256": "0f6afc25fc56c363151338ad7f72dd55973e720c8a9e270714de5190f50a3082"
       }
     ]
   },
   "quest": {
-    "versionCode": 10101999,
-    "versionName": "1.1.1",
+    "versionCode": 10200999,
+    "versionName": "1.2.0",
     "news": {
       "en": [
-        "Quest: new versions now install right from this launcher, without the PC.",
-        "Eight looks to choose from, four women and four men. Others see them online.",
-        "The game's own music on the car display, by genre and song.",
-        "Quest: driving and the garage can be played on a flat screen.",
-        "Fixed the pale strip at the edge of the windscreen."
+        "Resurrection Online: one account with a name and password, one career on PC, PC VR and Quest.",
+        "Shared traffic, races apart from the lobby, leaderboards.",
+        "Calls, messages and voice between players. All of it can be switched off.",
+        "Cars at the night meets are tuned differently every time.",
+        "Quest: finer interiors, and faults at the windscreen and doors repaired."
       ],
       "cs": [
-        "Quest: nové verze se teď instalují přímo z tohoto launcheru, bez počítače.",
-        "Osm vzhledů postav, čtyři ženy a čtyři muži. Vidí je i ostatní online.",
-        "Hudba ze hry na displeji v autě, podle žánru i skladby.",
-        "Quest: jízda i garáž jdou hrát na plochém plátně.",
-        "Opravený světlý pruh na kraji čelního skla."
+        "Resurrection Online: jeden účet se jménem a heslem, jedna kariéra na PC, v PCVR i v Questu.",
+        "Společná doprava, závody mimo lobby a žebříčky.",
+        "Hovory, SMS a hlas mezi hráči. Všechno jde vypnout.",
+        "Auta na nočních srazech mají pokaždé jiný tuning.",
+        "Quest: podrobnější interiéry a opravené chyby u čelního skla a dveří."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.1.1/MC3-Quest.apk",
-    "size": 184909604,
-    "sha256": "34b8db9ee3afa1c1faefc2876b091ba56eb2ad541f557da337dd75a0cfd9aff8",
-    "patches": [],
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-Quest.apk",
+    "size": 206860402,
+    "sha256": "a6010771fcbbe76c7aff54c256d5f12c46e74486f9dc52acf9c9d88e71679487",
+    "patches": [
+      {
+        "from": 10101999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-quest-1.1.1-to-1.2.0.mpnd",
+        "size": 50536109,
+        "sha256": "1e2040915165247b5b4f06a9eb44904ef2de0091743484cb7f07a37106ec00b9"
+      }
+    ],
     "game": "110c8bc5b2f577b1"
   }
 }

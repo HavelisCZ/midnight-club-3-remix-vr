@@ -47,15 +47,18 @@ The game takes any wheel that Windows sees as a game controller, there is no fix
 After that the Quest needs no PC. You can delete the ISO from the headset's Download folder.
 
 ## Play online
-1. In the launcher choose **RESURRECTION** and press **Play**.
-2. Choose **Online Career** in the main menu. No invitation or account is needed.
+1. In the launcher choose **RESURRECTION ONLINE** and press **Play**.
+2. The first time choose **Create an account**: a name (3 to 15 characters) and a password (8 to 20). No e-mail and no invitation are needed. Other players see the name.
+3. Next time it signs in by itself. The same name and password continue the same career on another PC or on the Quest.
 
-The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your online career is stored on it.
+Write the password down: a new one can be set only on a device that is still signed in. Do not use a password you have elsewhere. You need version 1.2.0 or newer.
+
+The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your account and online career are stored on it. Voice chat with players nearby, calls and messages can be switched off in the settings.
 
 ## Update
 - **PC, from version 1.1.1 on:** the launcher finds a new version by itself, downloads it and makes the game anew.
 - **Quest, from version 1.1.1 on:** the launcher in the headset finds a new version by itself. Choose it, allow the installation and play on. No PC, no cable.
-- **From 1.1.0, once and for the last time by hand, PC and Quest:** copy the small update package from the release page over your folder, then drag your ISO onto the same `.bat` file again.
+- **From 1.1.0, by hand, PC and Quest:** download the whole `MC3-Remix-VR.zip`, unpack it over your folder, then drag your ISO onto the same `.bat` file again.
 
 Now and then a big change may need the Quest's game made on the PC again. The launcher then says so before it downloads anything.
 
@@ -103,9 +106,9 @@ Hra na PC podporuje volanty ve VR i na monitoru: pedály, spojku, řadicí páku
 6. V headsetu otevři **Neznámé zdroje**, spusť **MC3 Remix VR**, vyber ISO ve složce **Download** a dej **Play**.
 
 ### Hraní online
-V launcheru zvol **RESURRECTION**, dej **Play** a v hlavním menu vyber **Online Career**. Pozvánku ani účet nepotřebuješ. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvoji online kariéru.
+V launcheru zvol **RESURRECTION ONLINE** a dej **Play**. Poprvé zvol **Vytvořit účet**: jméno (3 až 15 znaků) a heslo (8 až 20). E-mail ani pozvánku nepotřebuješ, jméno vidí ostatní hráči. Příště tě to přihlásí samo a stejným jménem a heslem pokračuješ i na jiném PC nebo v Questu. Heslo si zapiš, nové nastavíš jen na zařízení, kde jsi ještě přihlášený, a nepoužívej heslo, které máš jinde. Potřebuješ verzi 1.2.0 nebo novější. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvůj účet a online kariéru. Hlas hráčů kolem, hovory a SMS jde vypnout v nastavení.
 
-**Aktualizace:** od verze 1.1.1 ji launcher na PC i v Questu najde a stáhne sám, Quest k tomu počítač nepotřebuje. Z verze 1.1.0 je potřeba ještě jednou stejný postup s novým balíčkem. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
+**Aktualizace:** od verze 1.1.1 ji launcher na PC i v Questu najde a stáhne sám, Quest k tomu počítač nepotřebuje. Z verze 1.1.0 stáhni celý nový balíček, rozbal ho přes starou složku a znovu přetáhni ISO. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
 
 **Nikdy nesdílej** svoje ISO, `mcdub3remix.exe`, `libgame.so` ani složky `work` a `quest-out`. Obsahují hru.
 
