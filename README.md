@@ -11,6 +11,7 @@
 - You walk through garages, showrooms and the city, and buy and fit parts by hand
 - A telephone, a touch display and a map in the car
 - Your own character, night meets, police chases and money races
+- **Steering wheel support on the PC**, in VR and on a monitor: pedals, clutch, H-shifter, paddles, handbrake and force feedback
 - Menus in 14 languages
 
 ## What you need
@@ -27,6 +28,13 @@ Please do not ask for the game or post links to it here.
 4. Choose **VR** or **PC** (monitor) and press **Play**. For VR, start your headset first.
 
 Next time start `MC3\mc3_launcher.exe`. In the game, **F1** opens the settings.
+
+## Play with a steering wheel (PC)
+1. Connect the wheel and its pedals before you start the game.
+2. The first time, a guide opens by itself and sets up steering, pedals, gears and force feedback. Each wheel keeps its own settings.
+3. Drive. In VR the steering wheel in the car turns with yours.
+
+The game takes any wheel that Windows sees as a game controller, there is no fixed list of models. The support is new and has not been checked on every brand, so please [report](../../issues) how yours works, with its exact model. Wheels do not work in the version that runs on the Quest by itself.
 
 ## Install on a Meta Quest 3
 1. Turn on **developer mode** for your headset in the Meta Horizon app on your phone.
@@ -82,6 +90,9 @@ Based on [mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) by Laure Ladast
 2. Přetáhni svoje ISO na **PC - drag ISO here.bat** a počkej na **DONE**. Trvá to pár minut.
 3. Otevře se launcher. Klikni na **Choose game** a vyber stejné ISO.
 4. Zvol **VR** nebo **PC** (monitor) a dej **Play**. Pro VR nejdřív zapni headset.
+
+### Hraní s volantem (PC)
+Hra na PC podporuje volanty ve VR i na monitoru: pedály, spojku, řadicí páku H, pádla, ruční brzdu a zpětnou vazbu (force feedback). Připoj volant před spuštěním hry. Poprvé se sám otevře průvodce nastavením. Hra bere každý volant, který Windows vidí jako herní ovladač. Podpora je nová a není ověřená u všech značek, takže prosím [napiš](../../issues), jak ti funguje, a přidej přesný model. Ve verzi, která běží samostatně v Questu, volanty nefungují.
 
 ### Instalace na Meta Quest 3
 1. V aplikaci Meta Horizon v telefonu zapni headsetu **režim pro vývojáře**.
