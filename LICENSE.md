@@ -4,6 +4,8 @@ Midnight Club 3 Remix VR, (c) 2026 HavelisCZ. An unofficial, non-commercial fan 
 
 These terms cover what the author of this mod made: its own code, 3D models, pictures, texts, sounds, the online mode and its server ("the Mod").
 
+**The folder `fixes` is not covered by these terms.** It has its own open licences (MIT, parts LGPL 2.1 or later), named in [fixes/README.md](fixes/README.md). The Mod's additions and its online mode are not in that folder, and nothing in it gives a right to them.
+
 **You may**
 - download the Mod from this page and use it for yourself, free of charge,
 - make videos, streams and pictures of it, also with advertising on them,

@@ -55,8 +55,11 @@ Do the same steps with the new package. Do not uninstall the app from the Quest:
 ## Report a problem
 Open an [issue](../../issues): PC or Quest, your headset, what you did and what happened. Do not attach game files.
 
+## Source of the fixes
+The folder [fixes](fixes) holds the source of the original port with our bug fixes and speed-ups. It has its own open licences (MIT, parts LGPL), so you may use it in your own projects. The VR mode, the additions of this mod and the online mode are not in it and stay closed.
+
 ## Terms and credits
-Free, for personal use. Do not re-upload, sell or present it as your own: see [LICENSE.md](LICENSE.md).
+The mod is free, for personal use. Do not re-upload, sell or present it as your own: see [LICENSE.md](LICENSE.md). The folder [fixes](fixes) has its own licences.
 
 Based on [mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) by Laure Ladastra (MIT) and [xboxrecomp](https://github.com/sp00nznet/xboxrecomp) by sp00nz and contributors (MIT, with parts of [xemu](https://github.com/xemu-project/xemu) under LGPL). This is not an official version of those projects, so please report problems here and not there.
 
@@ -90,3 +93,5 @@ V launcheru zvol **RESURRECTION**, dej **Play** a v hlavním menu vyber **Online
 **Nikdy nesdílej** svoje ISO, `mcdub3remix.exe`, `libmain.so` ani složky `work` a `quest-out`. Obsahují hru.
 
 Mod je jen pro osobní použití. Nenahrávej ho jinam, neprodávej ho a nevydávej ho za svůj: [LICENSE.md](LICENSE.md).
+
+**Zdrojáky oprav:** složka [fixes](fixes) obsahuje původní port s našimi opravami chyb a zrychlením, pod vlastními otevřenými licencemi (MIT, části LGPL). VR, doplňky modu a online režim v ní nejsou a zůstávají uzavřené.

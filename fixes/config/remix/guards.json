@@ -1,0 +1,17 @@
+{
+ "note": "Tests placed in front of blocks of the lifted code (translator --guards). Change this file: make relift.",
+ "guards": [
+  {
+   "at": "0x0042CDCC",
+   "if": "eax == 0",
+   "goto": "0x0042D0A8",
+   "note": "WMA overlap-add (sub_0042CC84), first loop: a do-while of 16 samples ending dec eax; jne. Entered with a count of 0 (fewer than 16 samples left) it ran 4 G turns through memory: the crash at a song change (leaving the garage, entering the career). Skip it, its registers as they were. From mc3port (SickSartori, MIT), issue #13."
+  },
+  {
+   "at": "0x0042D12C",
+   "if": "eax == 0",
+   "goto": "0x0042D428",
+   "note": "WMA overlap-add, second loop (backwards), same do-while; same fix."
+  }
+ ]
+}
