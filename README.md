@@ -10,7 +10,7 @@
 - You sit in the car: own cabins, working mirrors, hands on the wheel, gear lever and handbrake
 - You walk through garages, showrooms and the city, and buy and fit parts by hand
 - A telephone, a touch display and a map in the car
-- Your own character, night meets, police chases and money races
+- Your own character with a shop for clothes, night meets, police chases and money races
 - **Steering wheel support on the PC**, in VR and on a monitor: pedals, clutch, H-shifter, paddles, handbrake and force feedback
 - Menus in 14 languages
 
@@ -48,10 +48,10 @@ After that the Quest needs no PC. You can delete the ISO from the headset's Down
 
 ## Play online
 1. In the launcher choose **RESURRECTION ONLINE** and press **Play**.
-2. The first time choose **Create an account**: a name (3 to 15 characters) and a password (8 to 20). No e-mail and no invitation are needed. Other players see the name.
+2. The first time choose **Create an account**: a name (3 to 15 characters) and a password (8 to 20). No e-mail and no invitation are needed. Other players see your nickname, which you can change, not the login name.
 3. Next time it signs in by itself. The same name and password continue the same career on another PC or on the Quest.
 
-Write the password down: a new one can be set only on a device that is still signed in. Do not use a password you have elsewhere. You need version 1.2.0 or newer.
+Write down the password and the recovery code the game shows you: with the code you can set a new password if you forget it. Do not use a password you have elsewhere. You need version 1.2.0 or newer.
 
 The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your account and online career are stored on it. Voice chat with players nearby, calls and messages can be switched off in the settings.
 
@@ -106,7 +106,7 @@ Hra na PC podporuje volanty ve VR i na monitoru: pedály, spojku, řadicí páku
 6. V headsetu otevři **Neznámé zdroje**, spusť **MC3 Remix VR**, vyber ISO ve složce **Download** a dej **Play**.
 
 ### Hraní online
-V launcheru zvol **RESURRECTION ONLINE** a dej **Play**. Poprvé zvol **Vytvořit účet**: jméno (3 až 15 znaků) a heslo (8 až 20). E-mail ani pozvánku nepotřebuješ, jméno vidí ostatní hráči. Příště tě to přihlásí samo a stejným jménem a heslem pokračuješ i na jiném PC nebo v Questu. Heslo si zapiš, nové nastavíš jen na zařízení, kde jsi ještě přihlášený, a nepoužívej heslo, které máš jinde. Potřebuješ verzi 1.2.0 nebo novější. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvůj účet a online kariéru. Hlas hráčů kolem, hovory a SMS jde vypnout v nastavení.
+V launcheru zvol **RESURRECTION ONLINE** a dej **Play**. Poprvé zvol **Vytvořit účet**: jméno (3 až 15 znaků) a heslo (8 až 20). E-mail ani pozvánku nepotřebuješ, ostatní hráči vidí tvoji přezdívku, kterou můžeš změnit, ne přihlašovací jméno. Příště tě to přihlásí samo a stejným jménem a heslem pokračuješ i na jiném PC nebo v Questu. Zapiš si heslo i záchranný kód, který ti hra ukáže: s ním si nastavíš nové heslo, když ho zapomeneš. Nepoužívej heslo, které máš jinde. Potřebuješ verzi 1.2.0 nebo novější. Server je malý a provozuje ho autor, takže může být občas plný nebo vypnutý. Během hraní vidí tvoji IP adresu, jako u každé online hry, a ukládá tvůj účet a online kariéru. Hlas hráčů kolem, hovory a SMS jde vypnout v nastavení.
 
 **Aktualizace:** od verze 1.1.1 ji launcher na PC i v Questu najde a stáhne sám, Quest k tomu počítač nepotřebuje. Z verze 1.1.0 stáhni celý nový balíček, rozbal ho přes starou složku a znovu přetáhni ISO. Aplikaci v Questu neodinstalovávej, přišel bys o uložené hry.
 

@@ -1,63 +1,63 @@
 {
   "pc": {
-    "versionCode": 10200999,
-    "versionName": "1.2.0",
+    "versionCode": 10201999,
+    "versionName": "1.2.1",
     "news": {
       "en": [
-        "Resurrection Online: one account with a name and password, one career on PC, PC VR and Quest.",
-        "Shared traffic, races apart from the lobby, leaderboards.",
-        "Calls, messages and voice between players. All of it can be switched off.",
-        "Cars at the night meets are tuned differently every time.",
-        "Quest: finer interiors, and faults at the windscreen and doors repaired."
+        "New clothes shop in San Diego: 20 outfits, bought with game money, worn on foot, in the car and online.",
+        "A mirror in your garage changes your clothes. Havelis sends you $5,000 for the first ones.",
+        "Online: other players see your hands and telephone. Horn at an orange dot to start a race together.",
+        "Accounts: a nickname apart from the login name, and a recovery code for a forgotten password.",
+        "Fixed: getting stuck when choosing a car or in the garage, steering, sky and lights flickering with mirrors on, the empty car revving."
       ],
       "cs": [
-        "Resurrection Online: jeden účet se jménem a heslem, jedna kariéra na PC, v PCVR i v Questu.",
-        "Společná doprava, závody mimo lobby a žebříčky.",
-        "Hovory, SMS a hlas mezi hráči. Všechno jde vypnout.",
-        "Auta na nočních srazech mají pokaždé jiný tuning.",
-        "Quest: podrobnější interiéry a opravené chyby u čelního skla a dveří."
+        "Nový obchod s oblečením v San Diegu: 20 outfitů za herní peníze, nosíš je pěšky, v autě i online.",
+        "Zrcadlo v garáži přepíná oblečení. Na první kousky ti Havelis pošle 5 000 $.",
+        "Online: ostatní vidí tvoje ruce i telefon. Zatroubením u oranžové tečky začnete společný závod.",
+        "Účty: přezdívka oddělená od přihlašovacího jména a záchranný kód pro zapomenuté heslo.",
+        "Opraveno: zaseknutí při výběru auta a v garáži, řízení, problikávání oblohy a světel se zrcátky, túrování prázdného auta."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-Remix-VR.zip",
-    "size": 1114031480,
-    "sha256": "eae8b1be013fee9cd24d99c7f0c025e89bb8b11c05aec10fdbb9e9b20f6229fe",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-Remix-VR.zip",
+    "size": 1221404254,
+    "sha256": "336cc7782d241f98efeee60f09097701698441746b418785e965927119907162",
     "patches": [
       {
-        "from": 10101999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-pc-1.1.1-to-1.2.0.zip",
-        "size": 209717490,
-        "sha256": "0f6afc25fc56c363151338ad7f72dd55973e720c8a9e270714de5190f50a3082"
+        "from": 10200999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-pc-1.2.0-to-1.2.1.zip",
+        "size": 329694231,
+        "sha256": "bbf92858bab6b3155613ca5599eebd1dc1610e040d7ec682ce3b505cfd67004b"
       }
     ]
   },
   "quest": {
-    "versionCode": 10200999,
-    "versionName": "1.2.0",
+    "versionCode": 10201999,
+    "versionName": "1.2.1",
     "news": {
       "en": [
-        "Resurrection Online: one account with a name and password, one career on PC, PC VR and Quest.",
-        "Shared traffic, races apart from the lobby, leaderboards.",
-        "Calls, messages and voice between players. All of it can be switched off.",
-        "Cars at the night meets are tuned differently every time.",
-        "Quest: finer interiors, and faults at the windscreen and doors repaired."
+        "New clothes shop in San Diego: 20 outfits, bought with game money, worn on foot, in the car and online.",
+        "A mirror in your garage changes your clothes. Havelis sends you $5,000 for the first ones.",
+        "Online: other players see your hands and telephone. Horn at an orange dot to start a race together.",
+        "Accounts: a nickname apart from the login name, and a recovery code for a forgotten password.",
+        "Fixed: getting stuck when choosing a car or in the garage, steering, sky and lights flickering with mirrors on, the empty car revving."
       ],
       "cs": [
-        "Resurrection Online: jeden účet se jménem a heslem, jedna kariéra na PC, v PCVR i v Questu.",
-        "Společná doprava, závody mimo lobby a žebříčky.",
-        "Hovory, SMS a hlas mezi hráči. Všechno jde vypnout.",
-        "Auta na nočních srazech mají pokaždé jiný tuning.",
-        "Quest: podrobnější interiéry a opravené chyby u čelního skla a dveří."
+        "Nový obchod s oblečením v San Diegu: 20 outfitů za herní peníze, nosíš je pěšky, v autě i online.",
+        "Zrcadlo v garáži přepíná oblečení. Na první kousky ti Havelis pošle 5 000 $.",
+        "Online: ostatní vidí tvoje ruce i telefon. Zatroubením u oranžové tečky začnete společný závod.",
+        "Účty: přezdívka oddělená od přihlašovacího jména a záchranný kód pro zapomenuté heslo.",
+        "Opraveno: zaseknutí při výběru auta a v garáži, řízení, problikávání oblohy a světel se zrcátky, túrování prázdného auta."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-Quest.apk",
-    "size": 206860402,
-    "sha256": "a6010771fcbbe76c7aff54c256d5f12c46e74486f9dc52acf9c9d88e71679487",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-Quest.apk",
+    "size": 263810101,
+    "sha256": "649d671791967061e147aa233cc44007f6f67fd24485554af56296b230534e03",
     "patches": [
       {
-        "from": 10101999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.0/MC3-quest-1.1.1-to-1.2.0.mpnd",
-        "size": 50536109,
-        "sha256": "1e2040915165247b5b4f06a9eb44904ef2de0091743484cb7f07a37106ec00b9"
+        "from": 10200999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-quest-1.2.0-to-1.2.1.mpnd",
+        "size": 65595454,
+        "sha256": "51f70c02ec3edbaf03b430c9f2462a3bbbdf89fb2030e36f5579eaf17653667b"
       }
     ],
     "game": "110c8bc5b2f577b1"
