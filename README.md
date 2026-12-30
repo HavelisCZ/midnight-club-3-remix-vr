@@ -11,6 +11,8 @@
 - You walk through garages, showrooms and the city, and buy and fit parts by hand
 - A telephone, a touch display and a map in the car
 - Your own character with a shop for clothes, night meets, police chases and money races
+- A Black Market with car parts and five steering wheels
+- Every button of the Quest controllers and gamepads can be set your way, with touches and combinations
 - **Steering wheel support on the PC**, in VR and on a monitor: pedals, clutch, H-shifter, paddles, handbrake and force feedback
 - Menus in 14 languages
 

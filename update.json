@@ -1,63 +1,87 @@
 {
   "pc": {
-    "versionCode": 10201999,
-    "versionName": "1.2.1",
+    "versionCode": 10202999,
+    "versionName": "1.2.2",
     "news": {
       "en": [
-        "New clothes shop in San Diego: 20 outfits, bought with game money, worn on foot, in the car and online.",
-        "A mirror in your garage changes your clothes. Havelis sends you $5,000 for the first ones.",
-        "Online: other players see your hands and telephone. Horn at an orange dot to start a race together.",
-        "Accounts: a nickname apart from the login name, and a recovery code for a forgotten password.",
-        "Fixed: getting stuck when choosing a car or in the garage, steering, sky and lights flickering with mirrors on, the empty car revving."
+        "Five steering wheels in the Black Market: wood, red cruiser, chrome chain, neo chrome and a skull. The skull opens in the American Royalty club.",
+        "Your own controls: Quest controllers and gamepads, with touches, hard presses and combinations.",
+        "The big map shows all races and activities, with a filter. Lock, move and resize it.",
+        "Fixed: cars of other players ahead of you in a race vanished.",
+        "Fixed: you can drive right up to the clothes shop. The roof flicker on the Quest, and stripes in the sky with mirrors on."
       ],
       "cs": [
-        "Nový obchod s oblečením v San Diegu: 20 outfitů za herní peníze, nosíš je pěšky, v autě i online.",
-        "Zrcadlo v garáži přepíná oblečení. Na první kousky ti Havelis pošle 5 000 $.",
-        "Online: ostatní vidí tvoje ruce i telefon. Zatroubením u oranžové tečky začnete společný závod.",
-        "Účty: přezdívka oddělená od přihlašovacího jména a záchranný kód pro zapomenuté heslo.",
-        "Opraveno: zaseknutí při výběru auta a v garáži, řízení, problikávání oblohy a světel se zrcátky, túrování prázdného auta."
+        "Pět volantů v Black Marketu: dřevěný, červený, řetězový, neo chrome a s lebkou. Lebka se odemkne v klubu American Royalty.",
+        "Vlastní ovládání: ovladače Questu i gamepady, včetně dotyků, silného stisku a kombinací.",
+        "Velká mapa ukazuje všechny závody a aktivity a má filtr. Jde zamknout, přesunout a zvětšit.",
+        "Opraveno: v závodě mizela auta hráčů, kteří jeli před tebou.",
+        "Opraveno: k obchodu s oblečením dojedeš autem až ke dveřím. Blikání střechy na Questu a pruhy v obloze se zrcátky."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-Remix-VR.zip",
-    "size": 1221404254,
-    "sha256": "336cc7782d241f98efeee60f09097701698441746b418785e965927119907162",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip",
+    "size": 1244672310,
+    "sha256": "1008e9eeab7bf3dea0f7cd06fcf359a74a94c3c728f7f9cda59d05fbdd27c075",
     "patches": [
       {
+        "from": 10101999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.1.1-to-1.2.2.zip",
+        "size": 339947519,
+        "sha256": "5c70335e4bfc34b5aa7dc3814205a202a3165a4841e03855d8b194f8c376ff94"
+      },
+      {
         "from": 10200999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-pc-1.2.0-to-1.2.1.zip",
-        "size": 329694231,
-        "sha256": "bbf92858bab6b3155613ca5599eebd1dc1610e040d7ec682ce3b505cfd67004b"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.2.0-to-1.2.2.zip",
+        "size": 337404828,
+        "sha256": "25cce546b18d121b9f27df004ce0a8f37fd167fa1b735f281f3cf4ac957ec9b9"
+      },
+      {
+        "from": 10201999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.2.1-to-1.2.2.zip",
+        "size": 267440117,
+        "sha256": "8b5e6c73e8a59c80abbc45aa4385367bce417293ac5120f8c35498d9a8baa003"
       }
     ]
   },
   "quest": {
-    "versionCode": 10201999,
-    "versionName": "1.2.1",
+    "versionCode": 10202999,
+    "versionName": "1.2.2",
     "news": {
       "en": [
-        "New clothes shop in San Diego: 20 outfits, bought with game money, worn on foot, in the car and online.",
-        "A mirror in your garage changes your clothes. Havelis sends you $5,000 for the first ones.",
-        "Online: other players see your hands and telephone. Horn at an orange dot to start a race together.",
-        "Accounts: a nickname apart from the login name, and a recovery code for a forgotten password.",
-        "Fixed: getting stuck when choosing a car or in the garage, steering, sky and lights flickering with mirrors on, the empty car revving."
+        "Five steering wheels in the Black Market: wood, red cruiser, chrome chain, neo chrome and a skull. The skull opens in the American Royalty club.",
+        "Your own controls: Quest controllers and gamepads, with touches, hard presses and combinations.",
+        "The big map shows all races and activities, with a filter. Lock, move and resize it.",
+        "Fixed: cars of other players ahead of you in a race vanished.",
+        "Fixed: you can drive right up to the clothes shop. The roof flicker on the Quest, and stripes in the sky with mirrors on."
       ],
       "cs": [
-        "Nový obchod s oblečením v San Diegu: 20 outfitů za herní peníze, nosíš je pěšky, v autě i online.",
-        "Zrcadlo v garáži přepíná oblečení. Na první kousky ti Havelis pošle 5 000 $.",
-        "Online: ostatní vidí tvoje ruce i telefon. Zatroubením u oranžové tečky začnete společný závod.",
-        "Účty: přezdívka oddělená od přihlašovacího jména a záchranný kód pro zapomenuté heslo.",
-        "Opraveno: zaseknutí při výběru auta a v garáži, řízení, problikávání oblohy a světel se zrcátky, túrování prázdného auta."
+        "Pět volantů v Black Marketu: dřevěný, červený, řetězový, neo chrome a s lebkou. Lebka se odemkne v klubu American Royalty.",
+        "Vlastní ovládání: ovladače Questu i gamepady, včetně dotyků, silného stisku a kombinací.",
+        "Velká mapa ukazuje všechny závody a aktivity a má filtr. Jde zamknout, přesunout a zvětšit.",
+        "Opraveno: v závodě mizela auta hráčů, kteří jeli před tebou.",
+        "Opraveno: k obchodu s oblečením dojedeš autem až ke dveřím. Blikání střechy na Questu a pruhy v obloze se zrcátky."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-Quest.apk",
-    "size": 263810101,
-    "sha256": "649d671791967061e147aa233cc44007f6f67fd24485554af56296b230534e03",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Quest.apk",
+    "size": 268926992,
+    "sha256": "5a33e5222d709bf149c27792ebeaf483e800853aa618961057ab99f4587d468b",
     "patches": [
       {
+        "from": 10101999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.1.1-to-1.2.2.mpnd",
+        "size": 110029813,
+        "sha256": "98715f4d976dd5a7fbc59cb64016f0361ab772070e533e65ca3e82bc756a6a97"
+      },
+      {
         "from": 10200999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.1/MC3-quest-1.2.0-to-1.2.1.mpnd",
-        "size": 65595454,
-        "sha256": "51f70c02ec3edbaf03b430c9f2462a3bbbdf89fb2030e36f5579eaf17653667b"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.2.0-to-1.2.2.mpnd",
+        "size": 68321776,
+        "sha256": "f3f438df76bc29dd035c5af60817cb7c4c5869626eeb18d00e5b42340c4f9803"
+      },
+      {
+        "from": 10201999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.2.1-to-1.2.2.mpnd",
+        "size": 7090064,
+        "sha256": "60fa82498daf5b67a483e718ffb6b3e342e098c3c4666a23ca3116e0edd380bb"
       }
     ],
     "game": "110c8bc5b2f577b1"
