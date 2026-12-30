@@ -1,19 +1,19 @@
 {
   "pc": {
-    "versionCode": 10204999,
-    "versionName": "1.2.4",
+    "versionCode": 10205999,
+    "versionName": "1.2.5",
     "news": {
       "en": [
-        "Write text messages on a keyboard in the air: lay the phone down and type with both hands.",
-        "An equaliser with presets, and music that really sounds from inside the car.",
-        "The phone's camera no longer puts out the lights around you. The ceiling mirror works in all cars.",
-        "With a real steering wheel your hands stay on the rim, and the engine never stops by itself."
+        "On the PC the car's touch display works properly with the game again. It was broken in 1.2.4.",
+        "The big map now shows tournaments too, and tells you which city has open races.",
+        "Left and right on the d-pad switch your own songs while they play.",
+        "Fixed a crash that could come after a race."
       ],
       "cs": [
-        "SMS píšeš na klávesnici ve vzduchu: telefon odložíš a píšeš oběma rukama.",
-        "Ekvalizér s předvolbami a hudba, která v autě opravdu hraje zevnitř.",
-        "Foťák v telefonu už nezhasíná světla kolem. Stropní zrcátko funguje ve všech autech.",
-        "S opravdovým volantem máš ruce na věnci a motor se sám nevypne."
+        "Na PC dotykový displej v autě zase správně spolupracuje s hrou. Ve verzi 1.2.4 byl rozbitý.",
+        "Velká mapa ukazuje i turnaje a napíše, ve kterém městě jsou otevřené závody.",
+        "Šipkami doleva a doprava přepínáš i svoje písničky, když zrovna hrají.",
+        "Opravený pád hry, který mohl přijít po závodu."
       ]
     },
     "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.1.1-to-1.2.4.zip",
@@ -34,74 +34,74 @@
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.2.1-to-1.2.4.zip",
-        "size": 34150992,
-        "sha256": "070279d8cd3ace4421b69c87e6c53ec3baef5125e9a15ced2806592dfa171bb8"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-pc-1.2.1-to-1.2.5.zip",
+        "size": 38536539,
+        "sha256": "03ace3b069741f3aeeb98f97bfe202b3274c79deb96d50f26eccf3a208fd005f"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.2.2-to-1.2.4.zip",
-        "size": 34128306,
-        "sha256": "ccea993e38c89feb65c73ad4ed896d7c6e45d310f197fb522fcf176774270c7c"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-pc-1.2.2-to-1.2.5.zip",
+        "size": 38603274,
+        "sha256": "bc21d1c7edd05e99a8270bc6ff4f8e034e0cbb3c5897d34e7e9293769c4bf0ae"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.2.3-to-1.2.4.zip",
-        "size": 12275267,
-        "sha256": "70d04b8a8c3778616a87abba408a5eaf1db9f15cbc9926aff60aa6d4a941dfe3"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-pc-1.2.3-to-1.2.5.zip",
+        "size": 18001959,
+        "sha256": "38a48304322c491c617e68c505c4e6e0963cf9603bdc5f20d5d5e204a372e173"
+      },
+      {
+        "from": 10204999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-pc-1.2.4-to-1.2.5.zip",
+        "size": 12880189,
+        "sha256": "d033452fa2655b745e8b5b6b564f9cafbab217e4d5efc13355341d6d5435188d"
       }
     ]
   },
   "quest": {
-    "versionCode": 10204999,
-    "versionName": "1.2.4",
+    "versionCode": 10205999,
+    "versionName": "1.2.5",
     "news": {
       "en": [
-        "Write text messages on a keyboard in the air: lay the phone down and type with both hands.",
-        "An equaliser with presets, and music that really sounds from inside the car.",
-        "The phone's camera no longer puts out the lights around you. The ceiling mirror works in all cars.",
-        "With a real steering wheel your hands stay on the rim, and the engine never stops by itself."
+        "On the PC the car's touch display works properly with the game again. It was broken in 1.2.4.",
+        "The big map now shows tournaments too, and tells you which city has open races.",
+        "Left and right on the d-pad switch your own songs while they play.",
+        "Fixed a crash that could come after a race."
       ],
       "cs": [
-        "SMS píšeš na klávesnici ve vzduchu: telefon odložíš a píšeš oběma rukama.",
-        "Ekvalizér s předvolbami a hudba, která v autě opravdu hraje zevnitř.",
-        "Foťák v telefonu už nezhasíná světla kolem. Stropní zrcátko funguje ve všech autech.",
-        "S opravdovým volantem máš ruce na věnci a motor se sám nevypne."
+        "Na PC dotykový displej v autě zase správně spolupracuje s hrou. Ve verzi 1.2.4 byl rozbitý.",
+        "Velká mapa ukazuje i turnaje a napíše, ve kterém městě jsou otevřené závody.",
+        "Šipkami doleva a doprava přepínáš i svoje písničky, když zrovna hrají.",
+        "Opravený pád hry, který mohl přijít po závodu."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.4/MC3-Quest.apk",
-    "size": 270330812,
-    "sha256": "5bbf7bb352648d1b1486615e1ae31ebd6bdf60366b68164b0a7bbe32bfb2a80c",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.5/MC3-Quest.apk",
+    "size": 270334636,
+    "sha256": "89ff102c2c34469c9092019692dab07e603199346c42de1d3b55d83df824f8c5",
     "patches": [
       {
-        "from": 10101999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-quest-1.1.1-to-1.2.4.mpnd",
-        "size": 113591444,
-        "sha256": "cdda8cbb3f97c60308ce525b73e53390afc95c66401eaf49d9788276aa0acd8c"
-      },
-      {
-        "from": 10200999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-quest-1.2.0-to-1.2.4.mpnd",
-        "size": 71882475,
-        "sha256": "696543f5634fa3d7d0dfd083c2eca0f47ecbbce0c311dbe6b6d92cb01b36a2db"
-      },
-      {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-quest-1.2.1-to-1.2.4.mpnd",
-        "size": 15204059,
-        "sha256": "85d34878b55466ebf4e58561a04d4f1f8dad6113990c009847622267791c75a2"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-quest-1.2.1-to-1.2.5.mpnd",
+        "size": 15140095,
+        "sha256": "5b0bef072e532b46968de211bf7b8f8931f2ac77e1c5128fa9d72f2fdc7e0d40"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-quest-1.2.2-to-1.2.4.mpnd",
-        "size": 15204096,
-        "sha256": "4722b7bcc64048771665293708c51dc63952123ccc4a2371d6dae6bf277fd200"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-quest-1.2.2-to-1.2.5.mpnd",
+        "size": 15206831,
+        "sha256": "f5365071e94c251201562e63695c0521cd5179c43cf5697e8aebc2e45647f1e1"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-quest-1.2.3-to-1.2.4.mpnd",
-        "size": 9160233,
-        "sha256": "7b3a9de664c9010f7bcb28fff46ed57d0031b07fff1897a462d9f02030e48fc4"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-quest-1.2.3-to-1.2.5.mpnd",
+        "size": 9164366,
+        "sha256": "a082f8dca13589691bf293d88a2b4a1413d57dbba8852fa2012dc12455adee5d"
+      },
+      {
+        "from": 10204999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.5/MC3-quest-1.2.4-to-1.2.5.mpnd",
+        "size": 4664629,
+        "sha256": "91131f6949ae0af875f196a914283678a57d6fb426d283e6c97a391808a4cb0a"
       }
     ],
     "game": "110c8bc5b2f577b1"
