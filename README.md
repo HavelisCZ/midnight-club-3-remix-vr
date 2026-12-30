@@ -11,7 +11,7 @@
 - You walk through garages, showrooms and the city, and buy and fit parts by hand
 - A telephone, a touch display and a map in the car
 - Your own character with a shop for clothes, night meets, police chases and money races
-- A Black Market with car parts and five steering wheels
+- A Black Market with car parts, fifteen steering wheels and a DJ desk
 - Every button of the Quest controllers and gamepads can be set your way, with touches and combinations
 - **Steering wheel support on the PC**, in VR and on a monitor: pedals, clutch, H-shifter, paddles, handbrake and force feedback
 - Menus in 14 languages
@@ -24,7 +24,7 @@
 Please do not ask for the game or post links to it here.
 
 ## Install on a PC
-1. Download `MC3-Remix-VR.zip` from [Releases](../../releases) and unpack all of it.
+1. Download [`MC3-Remix-VR.zip`](https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip) and unpack all of it.
 2. Drag your ISO onto **PC - drag ISO here.bat**. Wait for **DONE**, it takes a few minutes.
 3. The launcher opens. Click **Choose game** and pick the same ISO.
 4. Choose **VR** or **PC** (monitor) and press **Play**. For VR, start your headset first.
@@ -40,7 +40,7 @@ The game takes any wheel that Windows sees as a game controller, there is no fix
 
 ## Install on a Meta Quest 3
 1. Turn on **developer mode** for your headset in the Meta Horizon app on your phone.
-2. Download and unpack `MC3-Remix-VR.zip` on a Windows PC.
+2. Download [`MC3-Remix-VR.zip`](https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip) and unpack it on a Windows PC.
 3. Connect the headset to the PC with a USB cable.
 4. Drag your ISO onto **QUEST - drag ISO here.bat**.
 5. Put the headset on and allow **USB debugging**. Wait for **DONE** on the PC.
@@ -53,14 +53,16 @@ After that the Quest needs no PC. You can delete the ISO from the headset's Down
 2. The first time choose **Create an account**: a name (3 to 15 characters) and a password (8 to 20). No e-mail and no invitation are needed. Other players see your nickname, which you can change, not the login name.
 3. Next time it signs in by itself. The same name and password continue the same career on another PC or on the Quest.
 
-Write down the password and the recovery code the game shows you: with the code you can set a new password if you forget it. Do not use a password you have elsewhere. You need version 1.2.0 or newer.
+Write down the password and the recovery code the game shows you: with the code you can set a new password if you forget it. Do not use a password you have elsewhere. You need the newest version.
 
 The online career starts from zero and stays apart from your ordinary one. The server is small and run by the author, so it may be full or switched off at times. As in any online game, it sees your IP address while you are connected. Your account and online career are stored on it. Voice chat with players nearby, calls and messages can be switched off in the settings.
 
 ## Update
+The whole package is version 1.2.2. The launcher brings it to the newest version by itself, and downloads only what changed.
+
 - **PC, from version 1.1.1 on:** the launcher finds a new version by itself, downloads it and makes the game anew.
 - **Quest, from version 1.1.1 on:** the launcher in the headset finds a new version by itself. Choose it, allow the installation and play on. No PC, no cable.
-- **From 1.1.0, by hand, PC and Quest:** download the whole `MC3-Remix-VR.zip`, unpack it over your folder, then drag your ISO onto the same `.bat` file again.
+- **From 1.1.0, by hand, PC and Quest:** download the whole [`MC3-Remix-VR.zip`](https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip), unpack it over your folder, then drag your ISO onto the same `.bat` file again.
 
 Now and then a big change may need the Quest's game made on the PC again. The launcher then says so before it downloads anything.
 
@@ -91,7 +93,7 @@ Based on [mcdub3-nx](https://github.com/laureladastra/mcdub3-nx) by Laure Ladast
 > **Hra není součástí.** Potřebuješ vlastní obraz disku (ISO) verze pro původní Xbox. Projekt nemá nic společného s Rockstar Games, Take-Two Interactive, DUB, Microsoftem, Metou ani výrobci aut. Ochranné známky patří jejich vlastníkům.
 
 ### Instalace na PC
-1. V [Releases](../../releases) stáhni `MC3-Remix-VR.zip` a celý ho rozbal. Potřebuješ Windows 10 nebo 11 a asi 20 GB místa.
+1. Stáhni [`MC3-Remix-VR.zip`](https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip) a celý ho rozbal. Potřebuješ Windows 10 nebo 11 a asi 20 GB místa.
 2. Přetáhni svoje ISO na **PC - drag ISO here.bat** a počkej na **DONE**. Trvá to pár minut.
 3. Otevře se launcher. Klikni na **Choose game** a vyber stejné ISO.
 4. Zvol **VR** nebo **PC** (monitor) a dej **Play**. Pro VR nejdřív zapni headset.
@@ -101,7 +103,7 @@ Hra na PC podporuje volanty ve VR i na monitoru: pedály, spojku, řadicí páku
 
 ### Instalace na Meta Quest 3
 1. V aplikaci Meta Horizon v telefonu zapni headsetu **režim pro vývojáře**.
-2. Na počítači s Windows stáhni a rozbal `MC3-Remix-VR.zip`.
+2. Na počítači s Windows stáhni a rozbal [`MC3-Remix-VR.zip`](https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip).
 3. Připoj headset k počítači USB kabelem.
 4. Přetáhni svoje ISO na **QUEST - drag ISO here.bat**.
 5. Nasaď si headset, povol **ladění USB** a počkej na **DONE** na počítači.

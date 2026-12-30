@@ -1,87 +1,95 @@
 {
   "pc": {
-    "versionCode": 10202999,
-    "versionName": "1.2.2",
+    "versionCode": 10203999,
+    "versionName": "1.2.3",
     "news": {
       "en": [
-        "Five steering wheels in the Black Market: wood, red cruiser, chrome chain, neo chrome and a skull. The skull opens in the American Royalty club.",
-        "Your own controls: Quest controllers and gamepads, with touches, hard presses and combinations.",
-        "The big map shows all races and activities, with a filter. Lock, move and resize it.",
-        "Fixed: cars of other players ahead of you in a race vanished.",
-        "Fixed: you can drive right up to the clothes shop. The roof flicker on the Quest, and stripes in the sky with mirrors on."
+        "Ten new steering wheels in the Black Market, most of them opened by finishing a club's races. A rack for them stands in every garage.",
+        "The DJ desk is sold in the Black Market.",
+        "Touches of the Quest controllers can be bound to anything.",
+        "Online: everybody who knows the van meets it at the same place. Others now face the way they really look."
       ],
       "cs": [
-        "Pět volantů v Black Marketu: dřevěný, červený, řetězový, neo chrome a s lebkou. Lebka se odemkne v klubu American Royalty.",
-        "Vlastní ovládání: ovladače Questu i gamepady, včetně dotyků, silného stisku a kombinací.",
-        "Velká mapa ukazuje všechny závody a aktivity a má filtr. Jde zamknout, přesunout a zvětšit.",
-        "Opraveno: v závodě mizela auta hráčů, kteří jeli před tebou.",
-        "Opraveno: k obchodu s oblečením dojedeš autem až ke dveřím. Blikání střechy na Questu a pruhy v obloze se zrcátky."
+        "Deset nových volantů v Black Marketu, většina se odemkne dokončením závodů klubu. V každé garáži mají svůj stojan.",
+        "DJ pult se kupuje v Black Marketu.",
+        "Dotykové plochy ovladačů Questu si nastavíš, na co chceš.",
+        "Online: dodávku potkají na stejném místě všichni, kdo ji znají. Ostatní hráči jsou natočení tam, kam se opravdu dívají."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Remix-VR.zip",
-    "size": 1244672310,
-    "sha256": "1008e9eeab7bf3dea0f7cd06fcf359a74a94c3c728f7f9cda59d05fbdd27c075",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-pc-1.1.1-to-1.2.3.zip",
+    "size": 204326382,
+    "sha256": "fc431c8a4d2f97343b310a4083be18b3390475b386a14cf8e13cd881df95fb7a",
     "patches": [
       {
         "from": 10101999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.1.1-to-1.2.2.zip",
-        "size": 339947519,
-        "sha256": "5c70335e4bfc34b5aa7dc3814205a202a3165a4841e03855d8b194f8c376ff94"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-pc-1.1.1-to-1.2.3.zip",
+        "size": 204326382,
+        "sha256": "fc431c8a4d2f97343b310a4083be18b3390475b386a14cf8e13cd881df95fb7a"
       },
       {
         "from": 10200999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.2.0-to-1.2.2.zip",
-        "size": 337404828,
-        "sha256": "25cce546b18d121b9f27df004ce0a8f37fd167fa1b735f281f3cf4ac957ec9b9"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-pc-1.2.0-to-1.2.3.zip",
+        "size": 160073275,
+        "sha256": "7836012d8d69c79da0c4475c4e27abeab4492f43eb7defa0143b32d42817ac58"
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-pc-1.2.1-to-1.2.2.zip",
-        "size": 267440117,
-        "sha256": "8b5e6c73e8a59c80abbc45aa4385367bce417293ac5120f8c35498d9a8baa003"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-pc-1.2.1-to-1.2.3.zip",
+        "size": 29030036,
+        "sha256": "b001a9af523fab7cab795e9eb03218fb02266b7aaef416f50d0ee0595ee9d5de"
+      },
+      {
+        "from": 10202999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-pc-1.2.2-to-1.2.3.zip",
+        "size": 28697323,
+        "sha256": "91bd80d422107432502e900a7489caa8dbd77bd40efaf41971f1810f318cd724"
       }
     ]
   },
   "quest": {
-    "versionCode": 10202999,
-    "versionName": "1.2.2",
+    "versionCode": 10203999,
+    "versionName": "1.2.3",
     "news": {
       "en": [
-        "Five steering wheels in the Black Market: wood, red cruiser, chrome chain, neo chrome and a skull. The skull opens in the American Royalty club.",
-        "Your own controls: Quest controllers and gamepads, with touches, hard presses and combinations.",
-        "The big map shows all races and activities, with a filter. Lock, move and resize it.",
-        "Fixed: cars of other players ahead of you in a race vanished.",
-        "Fixed: you can drive right up to the clothes shop. The roof flicker on the Quest, and stripes in the sky with mirrors on."
+        "Ten new steering wheels in the Black Market, most of them opened by finishing a club's races. A rack for them stands in every garage.",
+        "The DJ desk is sold in the Black Market.",
+        "Touches of the Quest controllers can be bound to anything.",
+        "Online: everybody who knows the van meets it at the same place. Others now face the way they really look."
       ],
       "cs": [
-        "Pět volantů v Black Marketu: dřevěný, červený, řetězový, neo chrome a s lebkou. Lebka se odemkne v klubu American Royalty.",
-        "Vlastní ovládání: ovladače Questu i gamepady, včetně dotyků, silného stisku a kombinací.",
-        "Velká mapa ukazuje všechny závody a aktivity a má filtr. Jde zamknout, přesunout a zvětšit.",
-        "Opraveno: v závodě mizela auta hráčů, kteří jeli před tebou.",
-        "Opraveno: k obchodu s oblečením dojedeš autem až ke dveřím. Blikání střechy na Questu a pruhy v obloze se zrcátky."
+        "Deset nových volantů v Black Marketu, většina se odemkne dokončením závodů klubu. V každé garáži mají svůj stojan.",
+        "DJ pult se kupuje v Black Marketu.",
+        "Dotykové plochy ovladačů Questu si nastavíš, na co chceš.",
+        "Online: dodávku potkají na stejném místě všichni, kdo ji znají. Ostatní hráči jsou natočení tam, kam se opravdu dívají."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-Quest.apk",
-    "size": 268926992,
-    "sha256": "5a33e5222d709bf149c27792ebeaf483e800853aa618961057ab99f4587d468b",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-Quest.apk",
+    "size": 272888318,
+    "sha256": "90a3b7c260486b74a7bc80b92b2692a394be489bd349433c1120805986091d10",
     "patches": [
       {
         "from": 10101999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.1.1-to-1.2.2.mpnd",
-        "size": 110029813,
-        "sha256": "98715f4d976dd5a7fbc59cb64016f0361ab772070e533e65ca3e82bc756a6a97"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-quest-1.1.1-to-1.2.3.mpnd",
+        "size": 113500911,
+        "sha256": "2d2f26bc9013d32e75c51d91f0dab16c217e571b2b47f6747366a8213de95721"
       },
       {
         "from": 10200999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.2.0-to-1.2.2.mpnd",
-        "size": 68321776,
-        "sha256": "f3f438df76bc29dd035c5af60817cb7c4c5869626eeb18d00e5b42340c4f9803"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-quest-1.2.0-to-1.2.3.mpnd",
+        "size": 71790494,
+        "sha256": "46223208a3c986ddd0150493f49864aec72f225e355a421a04ac5ff35f4d310b"
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.2/MC3-quest-1.2.1-to-1.2.2.mpnd",
-        "size": 7090064,
-        "sha256": "60fa82498daf5b67a483e718ffb6b3e342e098c3c4666a23ca3116e0edd380bb"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-quest-1.2.1-to-1.2.3.mpnd",
+        "size": 10654630,
+        "sha256": "dc5ac47192beacdabe7e391ef5056d06110815bc3c25a1b007d7f56c2af58c77"
+      },
+      {
+        "from": 10202999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.3/MC3-quest-1.2.2-to-1.2.3.mpnd",
+        "size": 10654562,
+        "sha256": "070732a2b7d1c556d36e2d0937d3f0eeecaf1d857a5cdb7c19ccd5b6fabc5093"
       }
     ],
     "game": "110c8bc5b2f577b1"
