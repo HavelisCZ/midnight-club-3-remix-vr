@@ -1,15 +1,13 @@
 {
   "pc": {
-    "versionCode": 10208999,
-    "versionName": "1.2.8",
+    "versionCode": 10209999,
+    "versionName": "1.2.9",
     "news": {
       "en": [
-        "Letters no longer break and story films no longer turn green and red after some races.",
-        "Quest: a guard against yellow stripes in the sky when the mirrors are on."
+        "In the headset the picture no longer jerks slightly while driving, even at a steady frame rate."
       ],
       "cs": [
-        "Písmena se po pár závodech už nerozbíjejí a příběhové filmy nezelenají ani nečervenají.",
-        "Quest: pojistka proti žlutým pruhům na obloze se zapnutými zrcátky."
+        "V headsetu už obraz při jízdě drobně neškube, ani když jsou FPS v pořádku."
       ]
     },
     "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.1.1-to-1.2.4.zip",
@@ -30,106 +28,116 @@
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.1-to-1.2.8.zip",
-        "size": 43003838,
-        "sha256": "9ccbd682635d7a71c2ec8d359641c603c50d02983f88fa9fa3c631d3f01a72eb"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.1-to-1.2.9.zip",
+        "size": 43004891,
+        "sha256": "8e1d9f36a70d844bff4bf52b2a24dd1df512db137e9b5b9e2b581dcf8700db14"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.2-to-1.2.8.zip",
-        "size": 43003847,
-        "sha256": "8c88f49ee7cda6758e7bc369e6cc88c12211812bfe3508f8e145478756ff9a6d"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.2-to-1.2.9.zip",
+        "size": 43004887,
+        "sha256": "a50dd53cc55e9d2054add90eafe40d02b319acb392afce1ab372ea3d34a44171"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.3-to-1.2.8.zip",
-        "size": 22428699,
-        "sha256": "d7d0dcd754dfda13cf0f09541875355d4f61ddf86c880f0dfba4b5c341ded473"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.3-to-1.2.9.zip",
+        "size": 22430138,
+        "sha256": "957ef8bf86234beccd79c6ccb87ba096745f55a8972095812dc8398320aef2fd"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.4-to-1.2.8.zip",
-        "size": 17879644,
-        "sha256": "adfd1d1768dc146ae9a1f2f191eb6f586d9d9c45709c84f345ba0baa9943e6c3"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.4-to-1.2.9.zip",
+        "size": 17880887,
+        "sha256": "2192a3d00e3c0146039d6bdbbc68ba33aedd234c78a82efe202145e96118c784"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.5-to-1.2.8.zip",
-        "size": 13495100,
-        "sha256": "d4903cc991ca81c4fac28f7a69131b630869365cc8d62d665410c124287433cd"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.5-to-1.2.9.zip",
+        "size": 13496261,
+        "sha256": "234256e0e5064c14983f811b652cca3583c44ce0d6c72172412da8cd5fe5c6b7"
       },
       {
         "from": 10206999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.6-to-1.2.8.zip",
-        "size": 10667690,
-        "sha256": "c22ab38ad35a11c0834123d2ef11a2d15dbf7602da1b81f52aba56755a3d0aef"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.6-to-1.2.9.zip",
+        "size": 10696660,
+        "sha256": "01f4fe37cc749c082e9741b093004954358cdf494b633fa1a5eb4ae53126a9c5"
       },
       {
         "from": 10207999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-pc-1.2.7-to-1.2.8.zip",
-        "size": 5649570,
-        "sha256": "827c6bec350b5d4ef78db5206f03450aaf8863962addeafb35d0e2ff4dfa8397"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.7-to-1.2.9.zip",
+        "size": 5945478,
+        "sha256": "f958f4c3108971e1020749ac350c63c952b2f3f72e7a0abbcb1d9e2a73a686d5"
+      },
+      {
+        "from": 10208999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.8-to-1.2.9.zip",
+        "size": 5633088,
+        "sha256": "d8387ab20a429461a036197da6be12d6aa9ef81d5f471422ff7e454c90800fdf"
       }
     ]
   },
   "quest": {
-    "versionCode": 10208999,
-    "versionName": "1.2.8",
+    "versionCode": 10209999,
+    "versionName": "1.2.9",
     "news": {
       "en": [
-        "Letters no longer break and story films no longer turn green and red after some races.",
-        "Quest: a guard against yellow stripes in the sky when the mirrors are on."
+        "In the headset the picture no longer jerks slightly while driving, even at a steady frame rate."
       ],
       "cs": [
-        "Písmena se po pár závodech už nerozbíjejí a příběhové filmy nezelenají ani nečervenají.",
-        "Quest: pojistka proti žlutým pruhům na obloze se zapnutými zrcátky."
+        "V headsetu už obraz při jízdě drobně neškube, ani když jsou FPS v pořádku."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.8/MC3-Quest.apk",
-    "size": 272223517,
-    "sha256": "657648161fa80fc171bfb675f045b2d8f70e459bb0b224c1007990b9cbd54b80",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.9/MC3-Quest.apk",
+    "size": 272223397,
+    "sha256": "457e9e3ac9c8318bee15fb068dc8c1dca1f8fe385957cf5b874f004de111f086",
     "patches": [
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.1-to-1.2.8.mpnd",
-        "size": 16983937,
-        "sha256": "be4b6de8c9fa87be9ea6702b1ec4d9919718f2de4d249d674c04ca92ee9edfa3"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.1-to-1.2.9.mpnd",
+        "size": 16983844,
+        "sha256": "6a58e6819f48c7f2bafe563d86f6191f3d3f247368f098a98f8e9a33e4aefae8"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.2-to-1.2.8.mpnd",
-        "size": 16983948,
-        "sha256": "a76f2b99d7cf6e150b12feb3d9fa823ce60367bbb73fc98afac354d3f972d22e"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.2-to-1.2.9.mpnd",
+        "size": 16983840,
+        "sha256": "78528c474378001ee9fd47f24afa3ca3db056a1bd7e5f7c8946ceb288502027f"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.3-to-1.2.8.mpnd",
-        "size": 10940101,
-        "sha256": "1aa07ef81412ae04d7ea34cfdebaf3e2cb2a059fc147ad3350217aeb3fbcf28e"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.3-to-1.2.9.mpnd",
+        "size": 10940393,
+        "sha256": "a82a2d75bc1c14b0abec31d95bc37a400631049a8db735f6ec39fdf41b12f093"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.4-to-1.2.8.mpnd",
-        "size": 6439968,
-        "sha256": "65bf291a35e0fa0aef50f3a5d69cfcc3ba7a8627fb0fb17b0ffd701cea532a1d"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.4-to-1.2.9.mpnd",
+        "size": 6440063,
+        "sha256": "268b034fedb662401ea95ce0d00ace4fb2c5dea63c6242594a41f7e69e654f0d"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.5-to-1.2.8.mpnd",
-        "size": 6440012,
-        "sha256": "c129c654d8a907373a25d1acf52bedd2a5ef66adf3b6ef6fde6854f2c8bbaa1d"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.5-to-1.2.9.mpnd",
+        "size": 6440024,
+        "sha256": "61cc2bbe84fed7fb191a76c77b6ad76d566d0dc778635a4b9cdcb59006c5ae45"
       },
       {
         "from": 10206999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.6-to-1.2.8.mpnd",
-        "size": 4919562,
-        "sha256": "605b60f57a07e0d09153d7469915874e3cd3aee6e9708571c58fc4456f441357"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.6-to-1.2.9.mpnd",
+        "size": 4919658,
+        "sha256": "32d12624dbc8b84bd3bf2dfdc2f935027fd7c695633dd8204003b15a65e50c47"
       },
       {
         "from": 10207999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.8/MC3-quest-1.2.7-to-1.2.8.mpnd",
-        "size": 3233084,
-        "sha256": "a3a42d661cd7d4c5de768f05702cab22627450c6252964c6aeb1a5a17778c614"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.7-to-1.2.9.mpnd",
+        "size": 3233281,
+        "sha256": "870ca2de81fa14ffe8967863c19828f0ed7b6ac0f66ac4badf49f59bf4367384"
+      },
+      {
+        "from": 10208999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.8-to-1.2.9.mpnd",
+        "size": 3233271,
+        "sha256": "375185c66dfb57e601299061e211f975b7ed8ee398a959f090bc9c239de85f1c"
       }
     ],
     "game": "110c8bc5b2f577b1"
