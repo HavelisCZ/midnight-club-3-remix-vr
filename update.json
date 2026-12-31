@@ -1,13 +1,17 @@
 {
   "pc": {
-    "versionCode": 10209999,
-    "versionName": "1.2.9",
+    "versionCode": 10300999,
+    "versionName": "1.3.0",
     "news": {
       "en": [
-        "In the headset the picture no longer jerks slightly while driving, even at a steady frame rate."
+        "The picture no longer blinks when you land hard, hit something or get hit.",
+        "The game's own camera shake no longer gets into the headset.",
+        "The mirrors no longer stop for a moment near the shops."
       ],
       "cs": [
-        "V headsetu už obraz při jízdě drobně neškube, ani když jsou FPS v pořádku."
+        "Obraz už neproblikne při tvrdém dopadu ani při nárazu.",
+        "Do headsetu už neprocházejí otřesy kamery ze hry.",
+        "Zrcátka se u obchodů už na chvíli nezastaví."
       ]
     },
     "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.1.1-to-1.2.4.zip",
@@ -28,116 +32,132 @@
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.1-to-1.2.9.zip",
-        "size": 43004891,
-        "sha256": "8e1d9f36a70d844bff4bf52b2a24dd1df512db137e9b5b9e2b581dcf8700db14"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.1-to-1.3.0.zip",
+        "size": 43008454,
+        "sha256": "e396ceb499a20b3c33a2cafea863c15747e688b4cb34d6ad907c6d39f9b5e67e"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.2-to-1.2.9.zip",
-        "size": 43004887,
-        "sha256": "a50dd53cc55e9d2054add90eafe40d02b319acb392afce1ab372ea3d34a44171"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.2-to-1.3.0.zip",
+        "size": 42963055,
+        "sha256": "816580e545f04e94822f5ebc9eaa52ea5ae68cc4715866bb4e10d908b054297e"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.3-to-1.2.9.zip",
-        "size": 22430138,
-        "sha256": "957ef8bf86234beccd79c6ccb87ba096745f55a8972095812dc8398320aef2fd"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.3-to-1.3.0.zip",
+        "size": 22435478,
+        "sha256": "5041ee7775a3ed899a6fea7e393855b771c0f2d2bd37061ae324753171c288c8"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.4-to-1.2.9.zip",
-        "size": 17880887,
-        "sha256": "2192a3d00e3c0146039d6bdbbc68ba33aedd234c78a82efe202145e96118c784"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.4-to-1.3.0.zip",
+        "size": 17886093,
+        "sha256": "e1ef09c6855d75cd9d780dfe893d30096b3d9770c1b7eb4391aa15a174cb9e05"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.5-to-1.2.9.zip",
-        "size": 13496261,
-        "sha256": "234256e0e5064c14983f811b652cca3583c44ce0d6c72172412da8cd5fe5c6b7"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.5-to-1.3.0.zip",
+        "size": 13500005,
+        "sha256": "c463fd3ac5c5f989865171ba85a3b5fedb93a5332e6c9e487f8a2afc865cb969"
       },
       {
         "from": 10206999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.6-to-1.2.9.zip",
-        "size": 10696660,
-        "sha256": "01f4fe37cc749c082e9741b093004954358cdf494b633fa1a5eb4ae53126a9c5"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.6-to-1.3.0.zip",
+        "size": 10700602,
+        "sha256": "4d41153f288c470de25b70b27a1b8fddb085b3c7cd4873a80ad7c7feb38c7289"
       },
       {
         "from": 10207999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.7-to-1.2.9.zip",
-        "size": 5945478,
-        "sha256": "f958f4c3108971e1020749ac350c63c952b2f3f72e7a0abbcb1d9e2a73a686d5"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.7-to-1.3.0.zip",
+        "size": 5951284,
+        "sha256": "ac5d21b5be65dc4ec35648ddf4ecf6a122a1b52a977d495515735e4f09a4472d"
       },
       {
         "from": 10208999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-pc-1.2.8-to-1.2.9.zip",
-        "size": 5633088,
-        "sha256": "d8387ab20a429461a036197da6be12d6aa9ef81d5f471422ff7e454c90800fdf"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.8-to-1.3.0.zip",
+        "size": 5638903,
+        "sha256": "16d224cbf2712afba0ae42813fe40e0dc4dd0f0fb25456cdd20c61e5be5da82b"
+      },
+      {
+        "from": 10209999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-pc-1.2.9-to-1.3.0.zip",
+        "size": 5611015,
+        "sha256": "e011f012ff9ce31c4f2fd771a9799fa66b0af6b8bec338ffb3b95390c230e919"
       }
     ]
   },
   "quest": {
-    "versionCode": 10209999,
-    "versionName": "1.2.9",
+    "versionCode": 10300999,
+    "versionName": "1.3.0",
     "news": {
       "en": [
-        "In the headset the picture no longer jerks slightly while driving, even at a steady frame rate."
+        "The picture no longer blinks when you land hard, hit something or get hit.",
+        "The game's own camera shake no longer gets into the headset.",
+        "The mirrors no longer stop for a moment near the shops."
       ],
       "cs": [
-        "V headsetu už obraz při jízdě drobně neškube, ani když jsou FPS v pořádku."
+        "Obraz už neproblikne při tvrdém dopadu ani při nárazu.",
+        "Do headsetu už neprocházejí otřesy kamery ze hry.",
+        "Zrcátka se u obchodů už na chvíli nezastaví."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.9/MC3-Quest.apk",
-    "size": 272223397,
-    "sha256": "457e9e3ac9c8318bee15fb068dc8c1dca1f8fe385957cf5b874f004de111f086",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.3.0/MC3-Quest.apk",
+    "size": 272226185,
+    "sha256": "ca1ae805ededa2a3eebed832e7099dbbfba7a0c4c5af765fbf390973779e6d86",
     "patches": [
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.1-to-1.2.9.mpnd",
-        "size": 16983844,
-        "sha256": "6a58e6819f48c7f2bafe563d86f6191f3d3f247368f098a98f8e9a33e4aefae8"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.1-to-1.3.0.mpnd",
+        "size": 16984303,
+        "sha256": "20e82ae33e9c28fda0d2cd01d1aa842a3d51d62db2d3832969ff5d48f5b778c6"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.2-to-1.2.9.mpnd",
-        "size": 16983840,
-        "sha256": "78528c474378001ee9fd47f24afa3ca3db056a1bd7e5f7c8946ceb288502027f"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.2-to-1.3.0.mpnd",
+        "size": 16938902,
+        "sha256": "eaebf3b9a289a61088db55ce4f91d4bdd397af9e113d5b867ca983cd95ac54e1"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.3-to-1.2.9.mpnd",
-        "size": 10940393,
-        "sha256": "a82a2d75bc1c14b0abec31d95bc37a400631049a8db735f6ec39fdf41b12f093"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.3-to-1.3.0.mpnd",
+        "size": 10942626,
+        "sha256": "ce8de55a030f85a7b695fa75a616dd73af4185b4bed424ae906c0aa320bc9af4"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.4-to-1.2.9.mpnd",
-        "size": 6440063,
-        "sha256": "268b034fedb662401ea95ce0d00ace4fb2c5dea63c6242594a41f7e69e654f0d"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.4-to-1.3.0.mpnd",
+        "size": 6442164,
+        "sha256": "4b42d9dc232369d3fe328836556e9bd5347527d9dc2969f0070124fa7803f2e5"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.5-to-1.2.9.mpnd",
-        "size": 6440024,
-        "sha256": "61cc2bbe84fed7fb191a76c77b6ad76d566d0dc778635a4b9cdcb59006c5ae45"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.5-to-1.3.0.mpnd",
+        "size": 6440664,
+        "sha256": "6057ad2c694ce4057e662f05c5b06925c334d4967a6227d46c0e6cd20042732a"
       },
       {
         "from": 10206999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.6-to-1.2.9.mpnd",
-        "size": 4919658,
-        "sha256": "32d12624dbc8b84bd3bf2dfdc2f935027fd7c695633dd8204003b15a65e50c47"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.6-to-1.3.0.mpnd",
+        "size": 4920496,
+        "sha256": "fa4dd76a0e880766587947d1c2dbc813b175260c7ae812665392c14b60c64501"
       },
       {
         "from": 10207999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.7-to-1.2.9.mpnd",
-        "size": 3233281,
-        "sha256": "870ca2de81fa14ffe8967863c19828f0ed7b6ac0f66ac4badf49f59bf4367384"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.7-to-1.3.0.mpnd",
+        "size": 3235985,
+        "sha256": "af938e9fcf51dca1e9535bf71fb6f6d2cb7a91a201c37e6817f39368e7502be1"
       },
       {
         "from": 10208999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.9/MC3-quest-1.2.8-to-1.2.9.mpnd",
-        "size": 3233271,
-        "sha256": "375185c66dfb57e601299061e211f975b7ed8ee398a959f090bc9c239de85f1c"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.8-to-1.3.0.mpnd",
+        "size": 3235980,
+        "sha256": "48d498e031ddfb34d2a764447d383e4db5ea0f537f2274d743b38a5aadb03ce4"
+      },
+      {
+        "from": 10209999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.0/MC3-quest-1.2.9-to-1.3.0.mpnd",
+        "size": 3235947,
+        "sha256": "92a12dbde3ddf21abd65edc582e00b152a6eb5fb927e741c9b60f08be7f57d05"
       }
     ],
     "game": "110c8bc5b2f577b1"
