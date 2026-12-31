@@ -1,23 +1,23 @@
 {
   "pc": {
-    "versionCode": 10206999,
-    "versionName": "1.2.6",
+    "versionCode": 10207999,
+    "versionName": "1.2.7",
     "news": {
       "en": [
-        "You always sit in the same place in the car. Set it on the car's display: Settings, Car and garage, Driver's place.",
-        "The big map shows the same as the game's own map, with tournaments and all four cities.",
-        "Online the city never stops while you pause. A race cannot be restarted or left from the pause, only repeated after you lose it.",
-        "Rivals no longer lose their wheels and body in the distance (PC).",
-        "Twelve more actions for the buttons of a steering wheel (PC).",
-        "Many small fixes: the head on its neck, abilities when racing alone online, the greeting only once."
+        "The Black Van's chase now starts by itself after your first won tournament, online too. If you won one earlier, look for the Black Van on the map and drive into the ring.",
+        "Night meets come alive: racing and drifting cars, lowriders, trucks over ramps, motorcycles in a globe, supercars. The kinds take turns.",
+        "Food stands at the meets, with people who serve, queue and eat.",
+        "You can step down from the stage at a meet anywhere.",
+        "Steering wheels (PC): the car no longer revs by itself when the wheel falls silent, and buttons that stopped working after reconnecting work again.",
+        "Night meets run faster (PC)."
       ],
       "cs": [
-        "V autě sedíš vždy na stejném místě. Nastavíš ho na displeji v autě: Nastavení, Auto a garáž, Místo řidiče.",
-        "Velká mapa ukazuje totéž co mapa ve hře, i turnaje a všechna čtyři města.",
-        "Online se město při pauze nezastaví. Závod nejde z pauzy restartovat ani opustit, zopakuješ ho jen po prohře.",
-        "Soupeři v dálce už neztrácejí kola a karoserii (PC).",
-        "Dvanáct dalších akcí pro tlačítka volantu (PC).",
-        "Spousta drobných oprav: hlava sedí na krku, schopnosti aut v online závodě bez hráčů, uvítání jen jednou."
+        "Honička s černou dodávkou se po prvním vyhraném turnaji spustí sama, i online. Kdo vyhrál už dřív, najde na mapě Black Van a vjede do kruhu.",
+        "Noční srazy ožily: závodící a driftující auta, lowridery, trucky přes rampy, motorky v kouli, supersporty. Druhy srazů se střídají.",
+        "Na srazech stojí stánky s jídlem a lidé, kteří obsluhují, čekají ve frontě a jedí.",
+        "Z pódia na srazu slezeš kdekoliv.",
+        "Volanty (PC): auto samo netúruje, když se volant odmlčí, a tlačítka mrtvá po novém připojení zase fungují.",
+        "Noční srazy běží rychleji (PC)."
       ]
     },
     "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.1.1-to-1.2.4.zip",
@@ -38,90 +38,102 @@
       },
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-pc-1.2.1-to-1.2.6.zip",
-        "size": 38598900,
-        "sha256": "fa5a7701682f10a02dce21d00d940ad6bb222abc9b3a5191b84cf57e1e1b19a2"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.1-to-1.2.7.zip",
+        "size": 42999170,
+        "sha256": "83f5866a58b2c1be771430724b3fb3d2700d3576063bc77f1be1c4d1f55ec2e1"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-pc-1.2.2-to-1.2.6.zip",
-        "size": 38665814,
-        "sha256": "4fe5cfe17e74455d367b19a80bd1d5084f854da244e6e9c2931a83b523940ed5"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.2-to-1.2.7.zip",
+        "size": 42999163,
+        "sha256": "f3f6bb1b5211b55e09da67d3b94e089c381e6badcd0a5ba981884a16e7c0e106"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-pc-1.2.3-to-1.2.6.zip",
-        "size": 18092075,
-        "sha256": "7ac876664fc7d43a7f93cd3d54bc91ff864e8e53bdde5064571bf1354712c08c"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.3-to-1.2.7.zip",
+        "size": 22423921,
+        "sha256": "3138b7535e29628846ef66e8fcd85c9eb03770d161024d0a850c033be8324ce6"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-pc-1.2.4-to-1.2.6.zip",
-        "size": 13543505,
-        "sha256": "cc24aff8020b6a0b9ebc47aa5f6b11950a1797fc54daa3939e0112a6437b33de"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.4-to-1.2.7.zip",
+        "size": 17875083,
+        "sha256": "343112dc2d22746def7b7f04f086672a818617c429b5467ff2b509dd497b06c0"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-pc-1.2.5-to-1.2.6.zip",
-        "size": 9090316,
-        "sha256": "ada85173534358ccb814abe9e165f2750f6dfafc68a7a5ef62fcf8600e3d37e8"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.5-to-1.2.7.zip",
+        "size": 13490582,
+        "sha256": "2cc90646ac07fe19665610fcf71dcb3adcd52116e92c08205c34de520323c9a6"
+      },
+      {
+        "from": 10206999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-pc-1.2.6-to-1.2.7.zip",
+        "size": 10352502,
+        "sha256": "9d422426f9e2616c9c164a7ed889a523498743c9cd3dcfb122e6d0538f8ff11b"
       }
     ]
   },
   "quest": {
-    "versionCode": 10206999,
-    "versionName": "1.2.6",
+    "versionCode": 10207999,
+    "versionName": "1.2.7",
     "news": {
       "en": [
-        "You always sit in the same place in the car. Set it on the car's display: Settings, Car and garage, Driver's place.",
-        "The big map shows the same as the game's own map, with tournaments and all four cities.",
-        "Online the city never stops while you pause. A race cannot be restarted or left from the pause, only repeated after you lose it.",
-        "Rivals no longer lose their wheels and body in the distance (PC).",
-        "Twelve more actions for the buttons of a steering wheel (PC).",
-        "Many small fixes: the head on its neck, abilities when racing alone online, the greeting only once."
+        "The Black Van's chase now starts by itself after your first won tournament, online too. If you won one earlier, look for the Black Van on the map and drive into the ring.",
+        "Night meets come alive: racing and drifting cars, lowriders, trucks over ramps, motorcycles in a globe, supercars. The kinds take turns.",
+        "Food stands at the meets, with people who serve, queue and eat.",
+        "You can step down from the stage at a meet anywhere.",
+        "Steering wheels (PC): the car no longer revs by itself when the wheel falls silent, and buttons that stopped working after reconnecting work again.",
+        "Night meets run faster (PC)."
       ],
       "cs": [
-        "V autě sedíš vždy na stejném místě. Nastavíš ho na displeji v autě: Nastavení, Auto a garáž, Místo řidiče.",
-        "Velká mapa ukazuje totéž co mapa ve hře, i turnaje a všechna čtyři města.",
-        "Online se město při pauze nezastaví. Závod nejde z pauzy restartovat ani opustit, zopakuješ ho jen po prohře.",
-        "Soupeři v dálce už neztrácejí kola a karoserii (PC).",
-        "Dvanáct dalších akcí pro tlačítka volantu (PC).",
-        "Spousta drobných oprav: hlava sedí na krku, schopnosti aut v online závodě bez hráčů, uvítání jen jednou."
+        "Honička s černou dodávkou se po prvním vyhraném turnaji spustí sama, i online. Kdo vyhrál už dřív, najde na mapě Black Van a vjede do kruhu.",
+        "Noční srazy ožily: závodící a driftující auta, lowridery, trucky přes rampy, motorky v kouli, supersporty. Druhy srazů se střídají.",
+        "Na srazech stojí stánky s jídlem a lidé, kteří obsluhují, čekají ve frontě a jedí.",
+        "Z pódia na srazu slezeš kdekoliv.",
+        "Volanty (PC): auto samo netúruje, když se volant odmlčí, a tlačítka mrtvá po novém připojení zase fungují.",
+        "Noční srazy běží rychleji (PC)."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.6/MC3-Quest.apk",
-    "size": 270352092,
-    "sha256": "09a6a3689626cadcef41174f7735ee6f4df27af2dc8bbbf876b583aa1887c0fb",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.2.7/MC3-Quest.apk",
+    "size": 272221277,
+    "sha256": "e9e5290f508d880fa83fe6333aa3adc69ce65dd8b06a57a7b14cc7c3118d0b8c",
     "patches": [
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-quest-1.2.1-to-1.2.6.mpnd",
-        "size": 15155917,
-        "sha256": "16c887dcc2ac8cec9e7ce3038bf292b82a317a4f8936a1194f472f0eb133d5a0"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.1-to-1.2.7.mpnd",
+        "size": 16981317,
+        "sha256": "d7558231abfadd4f715d8f50df434ae70019b68113f484c4c4ecee6a88ea80cd"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-quest-1.2.2-to-1.2.6.mpnd",
-        "size": 15222829,
-        "sha256": "facebd7141f3cdd0a4dd21ed6700f653f523e4ef62fefd0fb6ba0d172ca4a622"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.2-to-1.2.7.mpnd",
+        "size": 16981308,
+        "sha256": "cff62b9bdcb376cb1fbb14ab075483dda72ac12e744c10768559a389bd8add4d"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-quest-1.2.3-to-1.2.6.mpnd",
-        "size": 9180394,
-        "sha256": "f78551271ad0919c207ae702b171fcd0ac572ebb069e8dd67e26f7a5a7f9f172"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.3-to-1.2.7.mpnd",
+        "size": 10937368,
+        "sha256": "a97734949bfb72e3dcdeae1a9d081191684a96f80f9b705d5aff63c4bbb07104"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-quest-1.2.4-to-1.2.6.mpnd",
-        "size": 4680743,
-        "sha256": "70bd2f5d514ee99e1157613574fa05248465fc845c690313ac3d84a91e8db971"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.4-to-1.2.7.mpnd",
+        "size": 6437453,
+        "sha256": "171c356ae9a9118bbb605f6f5dd5b44edefc65c83a5ad338291eed6d2ed31b07"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.6/MC3-quest-1.2.5-to-1.2.6.mpnd",
-        "size": 4612145,
-        "sha256": "7b1c4d49624dd1fb5a4ef3e06a69f045a802ec993604339e4d7ae5b8db9c584d"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.5-to-1.2.7.mpnd",
+        "size": 6437540,
+        "sha256": "05973a82fa584f5da5980f9d536ec7f1a1c91475f0268d35f21903e414da7713"
+      },
+      {
+        "from": 10206999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.7/MC3-quest-1.2.6-to-1.2.7.mpnd",
+        "size": 4916749,
+        "sha256": "6e7f02db53f8c5ddfda66c27b9c9e9ed32b37c0be6c3a9d14b034972e9fd64aa"
       }
     ],
     "game": "110c8bc5b2f577b1"
