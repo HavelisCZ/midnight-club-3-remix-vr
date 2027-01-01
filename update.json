@@ -1,19 +1,21 @@
 {
   "pc": {
-    "versionCode": 10302999,
-    "versionName": "1.3.2",
+    "versionCode": 10400999,
+    "versionName": "1.4.0",
     "news": {
       "en": [
-        "PC: play another PC game or program on the car's display, the garage TV and the walls at the meets. Zoom it, move it, and control it with a gamepad or your Quest controllers. Your character really holds the gamepad.",
-        "Your own songs no longer crackle, and the engine and the street are heard better at the wheel. The game's own songs can be paused.",
-        "The car stays quiet in garages and shops until you sit in and drive off. The horn needs a real touch of the wheel's middle.",
-        "Fixed: Online Career could refuse the game and ask for an update that was already installed."
+        "Real weather: rain with puddles, sharp reflections, drops on the car and glass, spray, and recorded rain sounds. It stays dry under roofs.",
+        "New engine sounds for all 94 vehicles. Switch between old and new in REMASTERED.",
+        "PCVR: shadows from street lamps, real headlight beams, reflections on wet roads and a graphics overhaul. All on from the start, adjustable in the menu.",
+        "Hydraulics work with the headset, a gamepad and a steering wheel. A button can switch the headlights off.",
+        "Fixed: a street race could end without a word, other players' cars jumped, one SMS came again and again, regular short jerks on the PC."
       ],
       "cs": [
-        "PC: na displeji v autě, televizi v garáži a stěnách srazů si zahraješ jinou hru nebo program z počítače. Obraz přiblížíš a ovládáš gamepadem nebo Quest ovladači, postava gamepad opravdu drží.",
-        "Vlastní písničky už nepraskají, motor a ulice jsou za volantem lépe slyšet. Písničky ze hry jdou pozastavit.",
-        "Auto je v garážích a obchodech potichu, dokud nenasedneš a nevyjedeš. Klakson chce opravdový dotyk středu volantu.",
-        "Opraveno: online kariéra mohla hru odmítnout a chtít aktualizaci, kterou už hráč měl."
+        "Skutečné počasí: déšť s kalužemi, ostré odrazy, kapky na autě i skle, voda od kol a nahrané zvuky deště. Pod střechou neprší.",
+        "Nové zvuky motorů pro všech 94 vozidel. Starý a nový zvuk přepneš v REMASTERED.",
+        "PCVR: stíny od pouličních lamp, skutečné kužely světlometů, odrazy na mokré silnici a grafický overhaul. Vše zapnuté od začátku, v menu se dá změnit.",
+        "Hydraulika funguje s headsetem, gamepadem i volantem. Světlomety jdou vypnout tlačítkem.",
+        "Opraveno: závod mohl skončit beze slova, auta ostatních hráčů poskakovala, jedna SMS chodila pořád dokola, pravidelné krátké záseky na PC."
       ]
     },
     "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.2.4/MC3-pc-1.1.1-to-1.2.4.zip",
@@ -97,95 +99,109 @@
         "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-pc-1.3.1-to-1.3.2.zip",
         "size": 116257254,
         "sha256": "426aba7b42a6170b975565cfd57d21ef89a40b4bfc5f0a4c6fc59f2f366832fe"
+      },
+      {
+        "from": 10302999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-pc-1.3.2-to-1.4.0.zip",
+        "size": 58337402,
+        "sha256": "ee85a8b90310ab2447c692f298b44e61ad09f06bf4a2bc47bc016d3e7dc00330"
       }
     ]
   },
   "quest": {
-    "versionCode": 10302999,
-    "versionName": "1.3.2",
+    "versionCode": 10400999,
+    "versionName": "1.4.0",
     "news": {
       "en": [
-        "PC: play another PC game or program on the car's display, the garage TV and the walls at the meets. Zoom it, move it, and control it with a gamepad or your Quest controllers. Your character really holds the gamepad.",
-        "Your own songs no longer crackle, and the engine and the street are heard better at the wheel. The game's own songs can be paused.",
-        "The car stays quiet in garages and shops until you sit in and drive off. The horn needs a real touch of the wheel's middle.",
-        "Fixed: Online Career could refuse the game and ask for an update that was already installed."
+        "Real weather: rain with puddles, sharp reflections, drops on the car and glass, spray, and recorded rain sounds. It stays dry under roofs.",
+        "New engine sounds for all 94 vehicles. Switch between old and new in REMASTERED.",
+        "PCVR: shadows from street lamps, real headlight beams, reflections on wet roads and a graphics overhaul. All on from the start, adjustable in the menu.",
+        "Hydraulics work with the headset, a gamepad and a steering wheel. A button can switch the headlights off.",
+        "Fixed: a street race could end without a word, other players' cars jumped, one SMS came again and again, regular short jerks on the PC."
       ],
       "cs": [
-        "PC: na displeji v autě, televizi v garáži a stěnách srazů si zahraješ jinou hru nebo program z počítače. Obraz přiblížíš a ovládáš gamepadem nebo Quest ovladači, postava gamepad opravdu drží.",
-        "Vlastní písničky už nepraskají, motor a ulice jsou za volantem lépe slyšet. Písničky ze hry jdou pozastavit.",
-        "Auto je v garážích a obchodech potichu, dokud nenasedneš a nevyjedeš. Klakson chce opravdový dotyk středu volantu.",
-        "Opraveno: online kariéra mohla hru odmítnout a chtít aktualizaci, kterou už hráč měl."
+        "Skutečné počasí: déšť s kalužemi, ostré odrazy, kapky na autě i skle, voda od kol a nahrané zvuky deště. Pod střechou neprší.",
+        "Nové zvuky motorů pro všech 94 vozidel. Starý a nový zvuk přepneš v REMASTERED.",
+        "PCVR: stíny od pouličních lamp, skutečné kužely světlometů, odrazy na mokré silnici a grafický overhaul. Vše zapnuté od začátku, v menu se dá změnit.",
+        "Hydraulika funguje s headsetem, gamepadem i volantem. Světlomety jdou vypnout tlačítkem.",
+        "Opraveno: závod mohl skončit beze slova, auta ostatních hráčů poskakovala, jedna SMS chodila pořád dokola, pravidelné krátké záseky na PC."
       ]
     },
-    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.3.2/MC3-Quest.apk",
-    "size": 272370749,
-    "sha256": "e30a2eddc16aba555d2d526264c9dae476bf49c5a41244a06ebd5ae057bea9c6",
+    "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/v1.4.0/MC3-Quest.apk",
+    "size": 298875499,
+    "sha256": "b03e393bfe7224343402a23644338e0488cb8718edfc7ad345ee8c00175021f2",
     "patches": [
       {
         "from": 10201999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.1-to-1.3.2.mpnd",
-        "size": 45647727,
-        "sha256": "fbe694ac2a108d1420de92052acf00d65971736ba9c9ca1eef4bbe67a98f47ed"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.1-to-1.4.0.mpnd",
+        "size": 69877110,
+        "sha256": "75f1473b5e86e4ed788e63c372160f62786ca0761b6e9f953095a71c95a14e4d"
       },
       {
         "from": 10202999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.2-to-1.3.2.mpnd",
-        "size": 45647671,
-        "sha256": "3ad602eae192e06326c2e49ac5f61964034ba6cece717b39809f879282931a6b"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.2-to-1.4.0.mpnd",
+        "size": 69877085,
+        "sha256": "097a400c31e14cc3065defb04b39217391d6a24737981581ecabf40dd00b728e"
       },
       {
         "from": 10203999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.3-to-1.3.2.mpnd",
-        "size": 39603814,
-        "sha256": "3cdcdf9b7698498d15a7969585b21cca7a1081d3b2dcd2077fc03134d2a553ce"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.3-to-1.4.0.mpnd",
+        "size": 63834058,
+        "sha256": "7bbfee213189cf27ba676bf389fad3b391a5bb6c70edb9f4ee5f472690f46944"
       },
       {
         "from": 10204999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.4-to-1.3.2.mpnd",
-        "size": 35103855,
-        "sha256": "85b539100dff5c0b25bbdf3be3603f70b40be068d786c46415bc98906f7807d7"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.4-to-1.4.0.mpnd",
+        "size": 59333620,
+        "sha256": "b35c3adb390e85dc8043231556f15b76b16171aba47c27262c553de3d012e6f1"
       },
       {
         "from": 10205999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.5-to-1.3.2.mpnd",
-        "size": 35103762,
-        "sha256": "7ea89df3cf188c9a914055783b2f119dd9b27e72756e66054cf8024b43e7425b"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.5-to-1.4.0.mpnd",
+        "size": 59333645,
+        "sha256": "b6e70bf99f04107161c32a5131a3404ce2cd88cb555bdd474bb6c2704849523c"
       },
       {
         "from": 10206999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.6-to-1.3.2.mpnd",
-        "size": 35103845,
-        "sha256": "1e0e8ad5d405fb33e2bd384376e4f1ca2ae6ed3623a75714de181c0c50ebf543"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.6-to-1.4.0.mpnd",
+        "size": 59333625,
+        "sha256": "724788ff5b43f43b3f1011031ba8b0fd10ad409a93531624052355bdbd80dbda"
       },
       {
         "from": 10207999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.7-to-1.3.2.mpnd",
-        "size": 33417112,
-        "sha256": "09718b10d7155a692dd4e6d68b34b334dd444191fa95720318371cf3a2201065"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.7-to-1.4.0.mpnd",
+        "size": 57647111,
+        "sha256": "d2e1c2890e012144e4f234eb1a25af88db36c45562db7ef204a7b37a6c0994dc"
       },
       {
         "from": 10208999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.8-to-1.3.2.mpnd",
-        "size": 33417107,
-        "sha256": "61fe90f8ac4136ed49eb40f34922c20cf6e0703e0ea413066b4046be2f0f2070"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.8-to-1.4.0.mpnd",
+        "size": 57647212,
+        "sha256": "fe2cd9107a7bef85ab7cd03fbfd535e1f898c11cf555102f75386ceebf89ae77"
       },
       {
         "from": 10209999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.2.9-to-1.3.2.mpnd",
-        "size": 33417012,
-        "sha256": "7ccce1d0e353deeca5a6c72b6e3b27e8fdcbe8f4ffb65d0e0e7d6303b9d6e7f8"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.2.9-to-1.4.0.mpnd",
+        "size": 57647240,
+        "sha256": "9f4a103d108e823c9d0a5dc2b6538dfe624f3776d87bade6a256dc5b0ce5350e"
       },
       {
         "from": 10300999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.3.0-to-1.3.2.mpnd",
-        "size": 33417057,
-        "sha256": "21e8b80d469ddd4dfbbaf84fb3155e0198e9097a4136abd74ea0322855bad50b"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.3.0-to-1.4.0.mpnd",
+        "size": 57647235,
+        "sha256": "d440d02e07fdeabff04ee4bcfbef1bbd495830b4df79c9ae7ff76c3af2ede0be"
       },
       {
         "from": 10301999,
-        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.3.2/MC3-quest-1.3.1-to-1.3.2.mpnd",
-        "size": 33417008,
-        "sha256": "376feb44676d6f25cd75713ba707ce57d207dc51a6496d1b4daaddaf3df0ef2e"
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.3.1-to-1.4.0.mpnd",
+        "size": 57647231,
+        "sha256": "8292a7046d9e1681ff49c18f3d63bae23ad73fcbf7dda18c49787106ca760a73"
+      },
+      {
+        "from": 10302999,
+        "url": "https://github.com/HavelisCZ/midnight-club-3-remix-vr/releases/download/updates-1.4.0/MC3-quest-1.3.2-to-1.4.0.mpnd",
+        "size": 28893219,
+        "sha256": "8c9cdd2e714bf392d37ddb056974c19ec666ca4562e3488e5942f197d92d80db"
       }
     ],
     "game": "110c8bc5b2f577b1"
